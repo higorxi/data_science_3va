@@ -1,0 +1,8 @@
+# ambiente e arquivos temporários
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+
+# sobras de uma tentativa de criar o banco (podem ser apagadas)
+_to_delete/

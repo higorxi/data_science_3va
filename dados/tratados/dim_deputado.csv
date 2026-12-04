@@ -1,0 +1,649 @@
+id_deputado,nome_deputado,nome_civil,sexo,escolaridade,uf,id_partido,partido,situacao,condicao_eleitoral,partidos_na_legislatura
+62881,Danilo Forte,FRANCISCO DANILO BASTOS FORTE,M,Superior,CE,37903,PP,Exercício,Titular,2
+66385,Julio Arcoverde,JULIO FERRAZ ARCOVERDE,M,Superior,PI,37903,PP,Exercício,Titular,1
+66828,Fausto Pinato,FAUSTO RUY PINATO,M,Superior,SP,38009,UNIÃO,Exercício,Titular,2
+68720,Fábio Henrique,FABIO HENRIQUE SANTANA DE CARVALHO,M,Superior,SE,38009,UNIÃO,Suplência,Suplente,1
+69871,Bacelar,JOAO CARLOS BACELAR BATISTA,M,Pós-Graduação,BA,36851,PV,Exercício,Titular,1
+72442,Felipe Carreras,FELIPE AUGUSTO LYRA CARRERAS,M,Superior Incompleto,PE,36832,PSB,Exercício,Titular,1
+73433,Arlindo Chinaglia,ARLINDO CHIGNALIA JUNIOR,M,Pós-Graduação,SP,36844,PT,Exercício,Titular,1
+73441,Celso Russomanno,CELSO UBIRAJARA RUSSOMANNO,M,Superior,SP,37908,REPUBLICANOS,Exercício,Titular,1
+73486,Pompeo de Mattos,DARCI POMPEO DE MATTOS,M,Superior,RS,36786,PDT,Exercício,Titular,1
+73531,Ivan Valente,IVAN VALENTE,M,Superior,SP,36839,PSOL,Suplência,Suplente,1
+73579,Alberto Fraga,JOÃO ALBERTO FRAGA SILVA,M,Superior,DF,37906,PL,Exercício,Titular,1
+73604,Rui Falcão,RUI GOETHE DA COSTA FALCÃO,M,Superior,SP,36844,PT,Exercício,Titular,1
+73692,Osmar Terra,OSMAR GASPARINI TERRA,M,Pós-Graduação,RS,37906,PL,Exercício,Titular,2
+73701,Benedita da Silva,BENEDITA SOUZA DA SILVA SAMPAIO,F,Superior,RJ,36844,PT,Exercício,Titular,1
+73768,Dilceu Sperafico,DILCEU JOÃO SPERAFICO,M,Superior,PR,37903,PP,Exercício,Titular,1
+73778,Luiz Carlos Hauly,LUIZ CARLOS JORGE HAULY,M,Superior,PR,36896,PODE,Exercício,Titular,1
+73788,Ricardo Barros,RICARDO JOSÉ MAGALHÃES BARROS,M,Superior,PR,37903,PP,Exercício,Titular,1
+73801,Renildo Calheiros,RENILDO VASCONCELOS CALHEIROS,M,Superior,PE,36779,PCdoB,Exercício,Titular,1
+73806,Roseana Sarney,Roseana Sarney Murad,F,Superior,MA,36899,MDB,Licença,Titular,1
+73808,Sérgio Brito,SÉRGIO LUÍS LACERDA BRITO,M,Superior,BA,36834,PSD,Exercício,Titular,1
+74041,Luiz Couto,LUIZ ALBUQUERQUE COUTO,M,Superior,PB,36844,PT,Exercício,Titular,1
+74043,Wellington Roberto,JOSÉ WELLINGTON ROBERTO,M,Superior Incompleto,PB,36834,PSD,Exercício,Titular,2
+74044,Wilson Santiago,JOSÉ WILSON SANTIAGO,M,Superior,PB,37908,REPUBLICANOS,Exercício,Titular,1
+74052,Bosco Costa,JOÃO BOSCO DA COSTA,M,Superior Incompleto,SE,37906,PL,Suplência,Suplente,1
+74057,Alice Portugal,ALICE MAZZUCO PORTUGAL,F,Superior,BA,36779,PCdoB,Exercício,Titular,1
+74060,Daniel Almeida,DANIEL GOMES DE ALMEIDA,M,Superior,BA,36779,PCdoB,Exercício,Titular,1
+74065,Fatima Pelaes,FÁTIMA LÚCIA PELAES,F,Superior,AP,37908,REPUBLICANOS,Suplência,Suplente,1
+74075,Elcione Barbalho,ELCIONE THEREZINHA ZAHLUTH BARBALHO,F,Pós-Graduação,PA,36899,MDB,Exercício,Titular,1
+74079,José Priante,JOSÉ BENITO PRIANTE JÚNIOR,M,Superior,PA,36899,MDB,Exercício,Titular,1
+74084,Raimundo Santos,RAIMUNDO JOSÉ PEREIRA DOS SANTOS,M,Superior,PA,36834,PSD,Exercício,Titular,1
+74090,Átila Lins,ÁTILA SIDNEY LINS DE ALBUQUERQUE,M,Superior,AM,36834,PSD,Exercício,Titular,1
+74095,Pauderney Avelino,PAUDERNEY TOMAZ AVELINO,M,Superior,AM,38009,UNIÃO,Suplência,Suplente,1
+74140,José Carlos Araujo,JOSÉ CARLOS LEÃO DE ARAÚJO,M,Superior,BA,36786,PDT,Suplência,Suplente,1
+74141,Josias Gomes,JOSIAS GOMES DA SILVA,M,Pós-Graduação,BA,36844,PT,Vacância,Suplente,1
+74156,Leonardo Monteiro,JOSÉ LEONARDO COSTA MONTEIRO,M,Superior,MG,36844,PT,Exercício,Titular,1
+74158,Mário Heringer,MÁRIO LÚCIO HERINGER,M,Superior,MG,36786,PDT,Exercício,Titular,1
+74159,Odair Cunha,ODAIR JOSÉ DA CUNHA,M,Superior,MG,36844,PT,Vacância,Titular,1
+74160,Patrus Ananias,PATRUS ANANIAS DE SOUZA,M,Mestrado,MG,36844,PT,Exercício,Titular,1
+74161,Reginaldo Lopes,REGINALDO LÁZARO DE OLIVEIRA LOPES,M,Superior,MG,36844,PT,Exercício,Titular,1
+74171,Chico Alencar,FRANCISCO RODRIGUES DE ALENCAR FILHO,M,Mestrado,RJ,36839,PSOL,Exercício,Titular,1
+74253,Julio Lopes,JULIO LUIZ BAPTISTA LOPES,M,Superior,RJ,37903,PP,Exercício,Titular,1
+74262,Carlos Sampaio,CARLOS HENRIQUE FOCESI SAMPAIO,M,Superior,SP,36834,PSD,Exercício,Titular,2
+74270,Gilberto Nascimento,GILBERTO NASCIMENTO SILVA,M,Superior,SP,36896,PODE,Exercício,Titular,3
+74273,Jefferson Campos,JEFFERSON ALVES DE CAMPOS,M,Superior,SP,37906,PL,Exercício,Titular,1
+74283,Vicentinho,VICENTE PAULO DA SILVA,M,Pós-Graduação,SP,36844,PT,Suplência,Suplente,1
+74295,Inácio Arruda,INÁCIO FRANCISCO DE ASSIS NUNES ARRUDA,M,Superior Incompleto,CE,36779,PCdoB,Exercício,Suplente,1
+74299,Leônidas Cristino,JOSÉ LEÔNIDAS DE MENEZES CRISTINO,M,Superior,CE,36786,PDT,Suplência,Suplente,1
+74317,Júlio Cesar,JÚLIO CÉSAR DE CARVALHO LIMA,M,Superior,PI,36834,PSD,Exercício,Titular,1
+74356,Silas Câmara,SILAS CÂMARA,M,Superior,AM,37908,REPUBLICANOS,Exercício,Titular,1
+74371,Rubens Otoni,RUBENS OTONI GOMIDE,M,Superior,GO,36844,PT,Exercício,Titular,1
+74374,Geraldo Resende,GERALDO RESENDE PEREIRA,M,Superior,MS,38009,UNIÃO,Exercício,Titular,2
+74376,Vander Loubet,VANDER LUIZ DOS SANTOS LOUBET,M,Superior,MS,36844,PT,Exercício,Titular,1
+74383,Giacobo,FERNANDO LÚCIO GIACOBO,M,Superior,PR,36834,PSD,Licença,Titular,2
+74398,Maria do Rosário,MARIA DO ROSÁRIO NUNES,F,Mestrado,RS,36844,PT,Exercício,Titular,1
+74400,Paulo Pimenta,PAULO ROBERTO SEVERO PIMENTA,M,Superior,RS,36844,PT,Exercício,Titular,1
+74428,Mendonça Filho,JOSÉ MENDONÇA BEZERRA FILHO,M,Superior,PE,37906,PL,Exercício,Titular,2
+74454,Eunício Oliveira,EUNÍCIO LOPES DE OLIVEIRA,M,Superior,CE,36899,MDB,Vacância,Titular,1
+74467,Damião Feliciano,DAMIÃO FELICIANO DA SILVA,M,Mestrado,PB,38009,UNIÃO,Exercício,Titular,1
+74478,Luciano Bivar,LUCIANO CALDAS BIVAR,M,Superior,PE,36899,MDB,Exercício,Titular,2
+74537,Claudio Cajado,CLÁUDIO CAJADO SAMPAIO,M,Superior,BA,37903,PP,Exercício,Titular,1
+74550,João Leão,JOÃO FELIPE DE SOUZA LEÃO,M,Secundário,BA,37903,PP,Exercício,Titular,1
+74554,José Rocha,JOSÉ ALVES ROCHA,M,Pós-Graduação,BA,38009,UNIÃO,Exercício,Titular,1
+74574,Paulo Magalhães,PAULO SÉRGIO PARANHOS DE MAGALHÃES,M,Superior,BA,36834,PSD,Exercício,Titular,1
+74581,Gilmar Machado,GILMAR ALVES MACHADO,M,Superior,MG,36844,PT,Exercício,Efetivado,1
+74585,Lincoln Portela,LINCOLN DINIZ PORTELA,M,Superior,MG,37906,PL,Exercício,Titular,1
+74646,Aécio Neves,AÉCIO NEVES DA CUNHA,M,Superior,MG,36835,PSDB,Exercício,Titular,1
+74696,Alberto Mourão,ALBERTO PEREIRA MOURÃO,M,Superior,SP,36899,MDB,Vacância,Titular,1
+74784,Luiza Erundina,LUIZA ERUNDINA DE SOUSA,F,Mestrado,SP,36839,PSOL,Exercício,Titular,1
+74848,Jandira Feghali,JANDIRA FEGHALI,F,Pós-Graduação,RJ,36779,PCdoB,Exercício,Titular,1
+74856,Laura Carneiro,MARIA LAURA MONTEZA DE SOUZA CARNEIRO,F,Superior,RJ,36834,PSD,Exercício,Titular,1
+74858,Lindbergh Farias,LUIZ LINDBERGH FARIAS FILHO,M,Superior Incompleto,RJ,36844,PT,Exercício,Titular,1
+77003,Sergio Santos Rodrigues,SERGIO AUGUSTO SANTOS RODRIGUES,M,Doutorado Incompleto,MG,36896,PODE,Suplência,Suplente,1
+80815,Leo Prates,LEONARDO SILVA PRATES,M,Pós-Graduação,BA,37908,REPUBLICANOS,Exercício,Titular,2
+81055,Márcio Jerry,MÁRCIO JERRY SARAIVA BARROSO,M,Superior,MA,36779,PCdoB,Exercício,Titular,1
+88256,Clodoaldo Magalhães,CLODOALDO MAGALHÃES OLIVEIRA LYRA,M,Superior,PE,36851,PV,Exercício,Titular,1
+89536,Prof. Paulo Fernando,PAULO FERNANDO MELO DA COSTA,M,Superior,DF,37908,REPUBLICANOS,Suplência,Suplente,1
+91228,Waldemar Oliveira,WALDEMAR DE ANDRADA IGNÁCIO DE OLIVEIRA,M,Superior,PE,36898,AVANTE,Exercício,Titular,1
+92102,Leur Lomanto Júnior,LEUR ANTONIO DE BRITTO LOMANTO JUNIOR,M,Superior,BA,38009,UNIÃO,Exercício,Titular,1
+92346,Eduardo Bolsonaro,EDUARDO NANTES BOLSONARO,M,Superior,SP,37906,PL,Vacância,Titular,1
+92699,Fernando Monteiro,FERNANDO MONTEIRO DE ALBUQUERQUE,M,Superior,PE,36834,PSD,Exercício,Titular,3
+92776,Stefano Aguiar,STEFANO AGUIAR DOS SANTOS,M,Superior,MG,36834,PSD,Exercício,Titular,1
+98057,Lafayette de Andrada,LAFAYETTE LUIZ DOORGAL DE ANDRADA,M,Doutorado Incompleto,MG,37906,PL,Exercício,Titular,2
+98148,Cobalchini,VALDIR VITAL COBALCHINI,M,Superior,SC,36899,MDB,Exercício,Titular,1
+98615,Ismael,ISMAEL DOS SANTOS,M,Superior,SC,37906,PL,Exercício,Titular,2
+100689,Hildo do Candango,OSMARILDO ALVES DE SOUSA,M,,GO,37908,REPUBLICANOS,Suplência,Suplente,1
+103758,Luciano Azevedo,LUCIANO PALMA DE AZEVEDO,M,Superior,RS,36834,PSD,Suplência,Suplente,1
+104552,Socorro Neri,MARIA DO SOCORRO NERI MEDEIROS DE SOUZA,F,Doutorado,AC,37903,PP,Exercício,Titular,1
+107283,Gleisi Hoffmann,GLEISI HELENA HOFFMANN,F,Pós-Graduação,PR,36844,PT,Exercício,Titular,1
+107970,Ana Paula Leão,ANA PAULA PROCOPIO JUNQUEIRA,F,Superior,MG,37903,PP,Exercício,Titular,1
+109429,Benes Leocádio,LUIZ BENES LEOCADIO DE ARAUJO,M,Superior,RN,38009,UNIÃO,Exercício,Titular,1
+115200,Raniery Paulino,ROBERTO RANIERY DE AQUINO PAULINO,M,Superior,PB,37908,REPUBLICANOS,Suplência,Suplente,1
+116379,Darci de Matos,DARCI DE MATOS,M,Superior,SC,36834,PSD,Suplência,Suplente,1
+121948,Adriano do Baldy,ADRIANO ANTÔNIO AVELAR,M,Ensino Médio,GO,37903,PP,Exercício,Titular,1
+122158,Pedro Paulo,PEDRO PAULO CARVALHO TEIXEIRA,M,Mestrado,RJ,36834,PSD,Exercício,Titular,1
+122195,Leonardo Gadelha,LEONARDO DE MELO GADELHA,M,Mestrado,PB,36896,PODE,Suplência,Suplente,2
+122974,Pedro Lucas Fernandes,PEDRO LUCAS ANDRADE FERNANDES RIBEIRO,M,Superior,MA,38009,UNIÃO,Exercício,Titular,1
+123086,Átila Lira,ÁTILA DE MELO LIRA,M,Superior,PI,37903,PP,Exercício,Titular,1
+123756,Antônia Lúcia,ANTÔNIA LUCILÉIA CRUZ RAMOS CÂMARA,F,Superior,AC,36899,MDB,Exercício,Titular,2
+128760,Paulo Marinho Jr,PAULO CELSO FONSECA MARINHO JÚNIOR,M,Superior,MA,37906,PL,Suplência,Suplente,1
+129618,Gorete Pereira,MARIA GORETE PEREIRA,F,Pós-Graduação,CE,36899,MDB,Suplência,Suplente,2
+132504,Enio Verri,ENIO JOSÉ VERRI,M,Doutorado,PR,36844,PT,Vacância,Titular,1
+133439,André Figueiredo,ANDRÉ PEIXOTO FIGUEIREDO LIMA,M,Pós-Graduação,CE,36786,PDT,Exercício,Titular,1
+133810,Marcelo Moraes,MARCELO PIRES MORAES,M,Superior Incompleto,RS,37906,PL,Exercício,Titular,1
+136811,Afonso Hamm,JOSÉ ALFONSO EBERT HAMM,M,Superior,RS,37903,PP,Exercício,Titular,1
+137070,Vicentinho Júnior,VICENTE ALVES DE OLIVEIRA JUNIOR,M,Superior Incompleto,TO,36835,PSDB,Exercício,Titular,2
+138286,Luciano Alves,LUCIANO ALVES DOS SANTOS,M,Superior,PR,36834,PSD,Suplência,Suplente,1
+139285,Lídice da Mata,LÍDICE DA MATA E SOUZA,F,Superior,BA,36832,PSB,Exercício,Titular,1
+141391,Arnaldo Jardim,ARNALDO CALIL PEREIRA JARDIM,M,Superior,SP,37905,CIDADANIA,Exercício,Titular,1
+141398,Carlos Zarattini,CARLOS ALBERTO ROLIM ZARATTINI,M,Superior,SP,36844,PT,Exercício,Titular,1
+141408,Cleber Verde,CLEBER VERDE CORDEIRO MENDES,M,Superior,MA,36899,MDB,Exercício,Titular,2
+141411,Dagoberto Nogueira,DAGOBERTO NOGUEIRA FILHO,M,Superior,MS,37903,PP,Exercício,Titular,2
+141421,Eduardo da Fonte,EDUARDO HENRIQUE DA FONTE DE ALBUQUERQUE SILVA,M,Ensino Médio,PE,37903,PP,Exercício,Titular,1
+141431,Fernando Coelho Filho,FERNANDO BEZERRA DE SOUZA COELHO FILHO,M,Superior,PE,38009,UNIÃO,Exercício,Titular,1
+141450,Hugo Leal,HUGO LEAL MELO DA SILVA,M,Superior,RJ,36834,PSD,Exercício,Titular,1
+141456,Jilmar Tatto,JILMAR AUGUSTINHO TATTO,M,Superior,SP,36844,PT,Exercício,Titular,1
+141458,João Carlos Bacelar,JOÃO CARLOS PAOLILO BACELAR FILHO,M,Pós-Graduação,BA,37906,PL,Exercício,Titular,1
+141459,João Maia,JOÃO DA SILVA MAIA,M,Superior,RN,37903,PP,Exercício,Titular,2
+141464,José Airton Félix Cirilo,JOSÉ AIRTON FÉLIX CIRILO DA SILVA,M,Mestrado,CE,36844,PT,Exercício,Titular,1
+141470,José Guimarães,JOSÉ NOBRE GUIMARÃES,M,Superior,CE,36844,PT,Licença,Titular,1
+141480,Lázaro Botelho,LÁZARO BOTELHO MARTINS,M,Secundário,TO,37903,PP,Suplência,Suplente,1
+141485,Luiz Carlos Busato,LUIZ CARLOS GHIORZZI BUSATO,M,Superior,RS,38009,UNIÃO,Exercício,Titular,1
+141487,Luiz Fernando Faria,LUIZ FERNANDO RAMOS FARIA,M,Superior,MG,38009,UNIÃO,Exercício,Titular,2
+141488,Paulo Teixeira,LUIZ PAULO TEIXEIRA FERREIRA,M,Mestrado,SP,36844,PT,Exercício,Titular,1
+141516,Paulo Abi-Ackel,PAULO ABI-ACKEL,M,Mestrado,MG,36835,PSDB,Exercício,Titular,1
+141518,Paulinho da Força,PAULO PEREIRA DA SILVA,M,Ensino Médio,SP,37904,SOLIDARIEDADE,Exercício,Efetivado,1
+141531,Rodrigo de Castro,RODRIGO BATISTA DE CASTRO,M,Mestrado,MG,38009,UNIÃO,Exercício,Titular,1
+141533,Rodrigo Rollemberg,RODRIGO SOBRAL ROLLEMBERG,M,Superior,DF,36832,PSB,Exercício,Titular,1
+141555,Vinicius Carvalho,VINICIUS RAPOZO DE CARVALHO,M,Mestrado,SP,37906,PL,Exercício,Titular,2
+143084,Tiago Dimas,Tiago Dimas Braga Pereira,M,Superior Incompleto,TO,36896,PODE,Exercício,Titular,1
+143632,Domingos Neto,DOMINGOS GOMES DE AGUIAR NETO,M,Mestrado,CE,36834,PSD,Exercício,Titular,1
+143942,Caio Vianna,CAIO SANTOS VIANNA,M,Superior,RJ,36834,PSD,Suplência,Suplente,1
+150418,Márcio Marinho,MÁRCIO CARLOS MARINHO,M,Superior,BA,37908,REPUBLICANOS,Exercício,Titular,1
+152605,Glauber Braga,GLAUBER DE MEDEIROS BRAGA,M,Superior,RJ,36839,PSOL,Exercício,Titular,1
+153423,Renilce Nicodemos,RENILCE CONCEIÇÃO NICODEMOS DE ALBUQUERQUE,F,Superior,PA,36899,MDB,Exercício,Titular,1
+154178,Milton Vieira,MILTON VIEIRA PINTO,M,Superior Incompleto,SP,37908,REPUBLICANOS,Exercício,Titular,1
+154700,Paulo Soares,PAULO ROMEIRO DE ALMEIDA SOARES,M,,SP,36896,PODE,Suplência,Suplente,1
+156190,Marcel van Hattem,MARCEL VAN HATTEM,M,Mestrado,RS,37901,NOVO,Exercício,Titular,1
+157130,Túlio Gadêlha,TÚLIO GADÊLHA SALES DE MELO,M,Superior,PE,36834,PSD,Exercício,Titular,2
+160161,Marcelo Queiroz,MARCELO ANDRE CID HERACLITO DO PORTO QUEIROZ,M,Mestrado,RJ,36835,PSDB,Exercício,Titular,2
+160508,Afonso Florence,AFONSO BANDEIRA FLORENCE,M,Mestrado,BA,36844,PT,Exercício,Titular,1
+160510,Luis Tibé,LUIS HENRIQUE DE OLIVEIRA RESENDE,M,Superior Incompleto,MG,36898,AVANTE,Exercício,Titular,1
+160512,Aureo Ribeiro,AUREO LIDIO MOREIRA RIBEIRO,M,Superior Incompleto,RJ,37904,SOLIDARIEDADE,Exercício,Titular,1
+160517,Paulo Folletto,PAULO ROBERTO FOLLETTO,M,Superior,ES,36832,PSB,Exercício,Titular,1
+160518,Weliton Prado,WELITON FERNANDES PRADO,M,Pós-Graduação,MG,36834,PSD,Exercício,Titular,3
+160527,Aguinaldo Ribeiro,AGUINALDO VELLOSO BORGES RIBEIRO,M,Pós-Graduação,PB,37903,PP,Exercício,Titular,1
+160531,Jhonatan de Jesus,JOHNATHAN PEREIRA DE JESUS,M,Superior,RR,37908,REPUBLICANOS,Vacância,Titular,1
+160535,Marcon,DIONILSO MATEUS MARCON,M,Primário Incompleto,RS,36844,PT,Exercício,Titular,1
+160538,Bohn Gass,ELVINO JOSÉ BOHN GASS,M,Pós-Graduação,RS,36844,PT,Exercício,Titular,1
+160541,Arthur Lira,ARTHUR CÉSAR PEREIRA DE LIRA,M,Superior,AL,37903,PP,Exercício,Titular,1
+160545,Alexandre Leite,ALEXANDRE LEITE DA SILVA,M,Superior,SP,38009,UNIÃO,Exercício,Titular,1
+160548,Jonas Donizette,JONAS DONIZETTE FERREIRA,M,Superior Incompleto,SP,36832,PSB,Exercício,Titular,1
+160552,Danrlei de Deus Hinterholz,DANRLEI DE DEUS HINTERHOLZ,M,Ensino Médio,RS,36834,PSD,Exercício,Titular,1
+160553,Antonio Brito,ANTONIO LUIZ PARANHOS RIBEIRO LEITE DE BRITO,M,Superior,BA,36834,PSD,Exercício,Titular,1
+160556,Padre João,JOÃO CARLOS SIQUEIRA,M,Superior,MG,36844,PT,Exercício,Titular,1
+160558,Paulo Freire Costa,PAULO ROBERTO FREIRE DA COSTA,M,Superior,SP,37906,PL,Exercício,Titular,1
+160559,Alceu Moreira,ALCEU MOREIRA DA SILVA,M,Superior Incompleto,RS,36899,MDB,Exercício,Titular,1
+160561,Missionário José Olimpio,JOSÉ OLIMPIO SILVEIRA MORAES,M,Superior,SP,37906,PL,Exercício,Efetivado,1
+160569,Waldenor Pereira,WALDENOR ALVES PEREIRA FILHO,M,Doutorado Incompleto,BA,36844,PT,Exercício,Titular,1
+160575,Erika Kokay,ÉRIKA JUCÁ KOKAY,F,Superior,DF,36844,PT,Exercício,Titular,1
+160588,Diego Andrade,DIEGO LEONARDO DE ANDRADE CARVALHO,M,Pós-Graduação,MG,36834,PSD,Exercício,Titular,1
+160591,Vinicius Gurgel,VINICIUS DE AZEVEDO GURGEL,M,Superior,AP,37906,PL,Exercício,Titular,1
+160592,Zeca Dirceu,JOSÉ CARLOS BECKER DE OLIVEIRA E SILVA,M,Superior,PR,36844,PT,Exercício,Titular,1
+160598,Flávia Morais,FLÁVIA CARREIRO ALBUQUERQUE MORAIS,F,Superior,GO,36899,MDB,Exercício,Titular,2
+160599,Dimas Fabiano,DIMAS FABIANO TOLEDO JÚNIOR,M,Superior,MG,37903,PP,Exercício,Titular,1
+160600,Arthur Oliveira Maia,ARTHUR DE OLIVEIRA MAIA DA SILVA,M,Mestrado,BA,38009,UNIÃO,Exercício,Titular,1
+160601,Pr. Marco Feliciano,MARCO ANTÔNIO FELICIANO,M,Superior,SP,37906,PL,Exercício,Titular,1
+160604,Pedro Uczai,PEDRO FRANCISCO UCZAI,M,Mestrado,SC,36844,PT,Exercício,Titular,1
+160610,Valmir Assunção,VALMIR CARLOS DA ASSUNÇÃO,M,Ensino Fundamental,BA,36844,PT,Exercício,Titular,1
+160621,Sandro Alex,SANDRO ALEX CRUZ DE OLIVEIRA,M,Superior,PR,36834,PSD,Exercício,Titular,1
+160629,Romero Rodrigues,ROMERO RODRIGUES VEIGA,M,Mestrado,PB,36896,PODE,Exercício,Titular,2
+160632,Zé Silva,JOSÉ SILVA SOARES,M,Pós-Graduação,MG,38009,UNIÃO,Exercício,Titular,2
+160635,Ruy Carneiro,RUY MANUEL CARNEIRO BARBOSA DE ACA BELCHIOR,M,Superior,PB,36896,PODE,Exercício,Titular,2
+160640,Eros Biondini,EROS FERREIRA BIONDINI,M,Pós-Graduação,MG,37906,PL,Exercício,Titular,1
+160641,Professora Marcivania,MARCIVANIA DO SOCORRO DA ROCHA FLEXA,F,Superior,AP,36779,PCdoB,Exercício,Titular,1
+160642,Pastor Eurico,FRANCISCO EURICO DA SILVA,M,Superior Incompleto,PE,36835,PSDB,Exercício,Titular,2
+160665,Augusto Coutinho,AUGUSTO RODRIGUES COUTINHO DE MELO,M,Superior,PE,37908,REPUBLICANOS,Exercício,Titular,1
+160666,Félix Mendonça Júnior,FELIX DE ALMEIDA MENDONÇA JÚNIOR,M,Superior,BA,36786,PDT,Exercício,Titular,1
+160673,Giovani Cherini,GIOVANI CHERINI,M,Pós-Graduação,RS,37906,PL,Exercício,Titular,1
+160674,Hugo Motta,HUGO MOTTA WANDERLEY DA NÓBREGA,M,Superior,PB,37908,REPUBLICANOS,Exercício,Titular,1
+160758,Domingos Sávio,DOMINGOS SÁVIO CAMPOS RESENDE,M,Pós-Graduação,MG,37906,PL,Exercício,Titular,1
+160976,Tiririca,FRANCISCO EVERARDO TIRIRICA OLIVEIRA SILVA,M,Ensino Fundamental,SP,36834,PSD,Exercício,Titular,2
+161440,Pezenti,RAFAEL PEZENTI,M,Superior,SC,36899,MDB,Exercício,Titular,1
+161550,Emidinho Madeira,EMIDIO ALVES MADEIRA JUNIOR,M,Ensino Fundamental,MG,37906,PL,Exercício,Titular,1
+162067,Kiko Celeguim,FRANCISCO DANIEL CELEGUIM DE MORAIS,M,Superior,SP,36844,PT,Exercício,Titular,1
+162332,Luiz Nishimori,LUIZ HILOSHI NISHIMORI,M,Superior,PR,36834,PSD,Exercício,Titular,1
+163321,Ronaldo Nogueira,RONALDO NOGUEIRA DE OLIVEIRA,M,Superior,RS,37908,REPUBLICANOS,Suplência,Suplente,1
+164360,Carmen Zanotto,CARMEN EMÍLIA BONFÁ ZANOTTO,F,Superior,SC,37905,CIDADANIA,Vacância,Titular,1
+165470,Rodrigo Valadares,RODRIGO SANTANA VALADARES,M,Superior,SE,37906,PL,Exercício,Titular,2
+166402,Magda Mofatto,MAGDA MOFATTO HON,F,Ensino Fundamental,GO,37906,PL,Exercício,Titular,3
+171139,Loreny,LORENY MAYARA CAETANO ROBERTO,F,,SP,37904,SOLIDARIEDADE,Suplência,Suplente,1
+171617,Paulão,PAULO FERNANDO DOS SANTOS,M,Pós-Graduação,AL,36844,PT,Exercício,Titular,1
+171623,Fabio Reis,FABIO DE ALMEIDA REIS,M,Superior Incompleto,SE,36834,PSD,Exercício,Titular,1
+171786,Miguel Ângelo,MIGUEL ÂNGELO MONTEIRO ANDRADE,M,Mestrado,MG,36844,PT,Exercício,Titular,1
+175765,Ribamar Silva,RIBAMAR ANTONIO DA SILVA,M,,SP,36896,PODE,Exercício,Efetivado,2
+178829,Capitão Augusto,JOSE AUGUSTO ROSA,M,Mestrado,SP,37906,PL,Exercício,Titular,1
+178831,André Abdon,ANDRE DOS SANTOS ABDON,M,Superior,AP,37903,PP,Exercício,Titular,1
+178832,Leandre,LEANDRE DAL PONTE,F,Superior,PR,36834,PSD,Exercício,Titular,1
+178835,Afonso Motta,AFONSO ANTUNES DA MOTTA,M,Superior,RS,36786,PDT,Exercício,Titular,1
+178843,Marx Beltrão,MARX BELTRÃO LIMA SIQUEIRA,M,Superior,AL,38009,UNIÃO,Exercício,Titular,2
+178854,Elmar Nascimento,ELMAR JOSE VIEIRA NASCIMENTO,M,Pós-Graduação,BA,38009,UNIÃO,Exercício,Titular,1
+178857,Jorge Solla,JORGE JOSE SANTOS PEREIRA SOLLA,M,Doutorado,BA,36844,PT,Exercício,Titular,1
+178858,Mário Negromonte Jr.,MARIO SILVIO MENDES NEGROMONTE JÚNIOR,M,Superior,BA,36832,PSB,Exercício,Titular,2
+178860,Paulo Azi,PAULO VELLOSO DANTAS AZI,M,Superior,BA,38009,UNIÃO,Exercício,Titular,1
+178866,Luizianne Lins,LUIZIANNE DE OLIVEIRA LINS,F,Doutorado,CE,36886,REDE,Exercício,Titular,2
+178871,Evair Vieira de Melo,EVAIR VIEIRA DE MELO,M,Pós-Graduação,ES,37908,REPUBLICANOS,Exercício,Titular,2
+178873,Helder Salomão,HELDER IGNACIO SALOMAO,M,Pós-Graduação,ES,36844,PT,Exercício,Titular,1
+178876,Célio Silveira,CELIO ANTONIO DA SILVEIRA,M,Superior,GO,36899,MDB,Exercício,Titular,1
+178881,Aluisio Mendes,ALUISIO GUIMARAES MENDES FILHO,M,Superior,MA,37908,REPUBLICANOS,Exercício,Titular,2
+178882,André Fufuca,ANDRE LUIZ CARVALHO RIBEIRO,M,Superior,MA,37903,PP,Exercício,Titular,1
+178884,Hildo Rocha,HILDO AUGUSTO DA ROCHA NETO,M,Pós-Graduação,MA,36899,MDB,Exercício,Suplente,1
+178886,Juscelino Filho,JOSE JUSCELINO DOS SANTOS REZENDE FILHO,M,Superior,MA,36835,PSDB,Exercício,Titular,2
+178887,Rubens Pereira Júnior,RUBENS PEREIRA E SILVA JUNIOR,M,Superior,MA,36844,PT,Exercício,Titular,1
+178895,Misael Varella,MISAEL ARTUR FERREIRA VARELLA,M,Pós-Graduação,MG,36834,PSD,Exercício,Titular,1
+178896,Newton Cardoso Jr,NEWTON CARDOSO JUNIOR,M,Pós-Graduação,MG,36899,MDB,Exercício,Titular,1
+178905,Fabio Garcia,FABIO PAULINO GARCIA,M,Pós-Graduação,MT,38009,UNIÃO,Exercício,Titular,1
+178908,Delegado Éder Mauro,EDER MAURO CARDOSO BARRA,M,Superior,PA,37906,PL,Exercício,Titular,1
+178909,Hélio Leite,HELIO LEITE DA SILVA,M,Superior,PA,38009,UNIÃO,Vacância,Suplente,1
+178910,Joaquim Passarinho,JOAQUIM PASSARINHO PINTO DE SOUZA PORTO,M,Superior,PA,37906,PL,Exercício,Titular,1
+178927,Aliel Machado,ALIEL MACHADO BARK,M,Superior Incompleto,PR,36851,PV,Exercício,Titular,1
+178929,Diego Garcia,DIEGO ALEXSANDER GONCALO PAULA GARCIA,M,Superior,PR,38009,UNIÃO,Exercício,Titular,2
+178931,Luciano Ducci,LUCIANO DUCCI,M,Superior,PR,36832,PSB,Exercício,Titular,1
+178933,Sergio Souza,SERGIO DE SOUZA,M,Pós-Graduação,PR,36899,MDB,Exercício,Titular,1
+178934,Toninho Wandscheer,ANTONIO WANDSCHEER,M,Superior,PR,37903,PP,Exercício,Titular,2
+178937,Altineu Côrtes,ALTINEU CÔRTES FREITAS COUTINHO,M,Superior,RJ,37906,PL,Exercício,Titular,1
+178943,Marcos Soares,MARCOS BEZERRA RIBEIRO SOARES,M,Superior,RJ,36835,PSDB,Exercício,Titular,2
+178945,Rosangela Gomes,ROSANGELA DE SOUZA GOMES,F,Mestrado,RJ,37908,REPUBLICANOS,Exercício,Titular,1
+178946,Soraya Santos,SORAYA ALENCAR DOS SANTOS,F,Superior,RJ,37906,PL,Exercício,Titular,1
+178947,Sóstenes Cavalcante,SOSTENES SILVA CAVALCANTE,M,Superior,RJ,37906,PL,Exercício,Titular,1
+178954,Lucio Mosquini,LUCIO ANTONIO MOSQUINI,M,Pós-Graduação,RO,37906,PL,Exercício,Titular,2
+178962,Carlos Gomes,ANTONIO CARLOS GOMES DA SILVA,M,Superior Incompleto,RS,37908,REPUBLICANOS,Exercício,Titular,1
+178963,Covatti Filho,LUIS ANTONIO FRANCISCATTO COVATTI,M,Superior,RS,37903,PP,Exercício,Titular,1
+178964,Heitor Schuch,HEITOR JOSE SCHUCH,M,Superior Incompleto,RS,36834,PSD,Exercício,Titular,2
+178966,Geovania de Sá,Geovânia de Sá,F,Pós-Graduação,SC,37908,REPUBLICANOS,Exercício,Efetivado,2
+178970,João Daniel,JOAO SOMARIVA DANIEL,M,Ensino Médio,SE,36844,PT,Exercício,Titular,1
+178972,Alex Manente,ALEX SPINELLI MANENTE,M,Superior,SP,37905,CIDADANIA,Exercício,Titular,1
+178975,Baleia Rossi,LUIZ FELIPE BALEIA TENUTO ROSSI,M,Superior,SP,36899,MDB,Exercício,Titular,1
+178983,Marcio Alvino,MARCIO LUIZ ALVINO DE SOUZA,M,Superior,SP,37906,PL,Exercício,Titular,1
+178985,Miguel Lombardi,MIGUEL LOMBARDI,M,Superior,SP,37906,PL,Exercício,Titular,1
+178986,Nilto Tatto,NILTO IGNACIO TATTO,M,Superior,SP,36844,PT,Exercício,Titular,1
+178987,Orlando Silva,ORLANDO SILVA DE JESUS JUNIOR,M,Mestrado,SP,36779,PCdoB,Exercício,Suplente,1
+178989,Renata Abreu,RENATA HELLMEISTER DE ABREU MELO,F,Superior,SP,36896,PODE,Exercício,Titular,1
+178992,Vitor Lippi,VITOR LIPPI,M,Superior,SP,36834,PSD,Exercício,Titular,2
+178993,Carlos Henrique Gaguim,CARLOS HENRIQUE AMORIM,M,Pós-Graduação,TO,38009,UNIÃO,Exercício,Titular,1
+178997,Moses Rodrigues,MOSES HAENDEL MELO SPÍNDOLA RODRIGUES,M,Doutorado,CE,38009,UNIÃO,Exercício,Titular,1
+179000,Marcelo Álvaro Antônio,MARCELO HENRIQUE TEIXEIRA DIAS,M,Superior,MG,37906,PL,Exercício,Titular,1
+179001,Márcio Biolchi,MARCIO DELLA VALLE BIOLCHI,M,Superior,RS,36899,MDB,Exercício,Titular,1
+180214,Pastor Diniz,RAIMUNDO DINIZ ARAÚJO,M,Superior,RR,38009,UNIÃO,Exercício,Titular,1
+182146,Wolmer Araújo,WOLMER DE AZEVEDO ARAUJO,M,Superior,MA,37904,SOLIDARIEDADE,Suplência,Suplente,2
+188097,Merlong Solano,MERLONG SOLANO NOGUEIRA,M,Mestrado,PI,36844,PT,Exercício,Efetivado,1
+191923,Flávio Nogueira,FLÁVIO RODRIGUES NOGUEIRA,M,Superior,PI,36844,PT,Exercício,Titular,1
+194260,Nivaldo Albuquerque,NIVALDO FERREIRA DE ALBUQUERQUE NETO,M,Superior Incompleto,AL,38009,UNIÃO,Vacância,Não Eleito,2
+198197,Greyce Elias,GREYCE DE QUEIROZ ELIAS,F,Superior,MG,37906,PL,Exercício,Titular,2
+198783,Emanuel Pinheiro Neto,EMANUEL PINHEIRO DA SILVA PRIMO,M,Superior,MT,36834,PSD,Exercício,Titular,2
+204351,Dr. Luiz Ovando,LUIZ ALBERTO OVANDO,M,Superior,MS,37903,PP,Exercício,Titular,1
+204353,Aline Gurgel,ALINE PARANHOS VARONIL GURGEL,F,Superior,AP,38009,UNIÃO,Exercício,Titular,2
+204355,Da Vitoria,JOSIAS MARIO DA VITORIA,M,Superior,ES,37903,PP,Exercício,Titular,1
+204356,Amaro Neto,AMARO ROCHA NASCIMENTO NETO,M,Pós-Graduação,ES,37903,PP,Exercício,Titular,2
+204358,Beto Pereira,HUMBERTO REZENDE PEREIRA,M,Superior,MS,37908,REPUBLICANOS,Exercício,Titular,2
+204360,Silvia Cristina,SILVIA CRISTINA AMANCIO CHAGAS,F,Superior,RO,37903,PP,Exercício,Titular,2
+204361,Carlos Chiodini,CARLOS ALBERTO CHIODINI,M,Superior,SC,36899,MDB,Exercício,Titular,1
+204362,Ricardo Guidi,RICARDO ZANATTA GUIDI,M,Pós-Graduação,SC,37906,PL,Exercício,Titular,2
+204364,Eli Borges,ELI DIAS BORGES,M,Superior,TO,37908,REPUBLICANOS,Exercício,Titular,2
+204365,Gilson Marques,GILSON MARQUES VIEIRA,M,Pós-Graduação,SC,37901,NOVO,Exercício,Titular,1
+204367,Daniel Freitas,DANIEL COSTA DE FREITAS,M,Superior,SC,37906,PL,Exercício,Titular,1
+204368,Fabio Schiochet,FÁBIO LUIZ SCHIOCHET FILHO,M,Superior,SC,38009,UNIÃO,Exercício,Titular,1
+204369,Caroline de Toni,CAROLINE RODRIGUES DE TONI,F,Mestrado,SC,37906,PL,Exercício,Titular,1
+204372,Julio Cesar Ribeiro,JULIO CESAR RIBEIRO,M,Superior,DF,37908,REPUBLICANOS,Exercício,Titular,1
+204374,Bia Kicis,BEATRIZ KICIS TORRENTS DE SORDI,F,Superior,DF,37906,PL,Exercício,Titular,1
+204376,Coronel Armando,LUIZ ARMANDO SCHROEDER REIS,M,Pós-Graduação,SC,37903,PP,Suplência,Suplente,2
+204378,Coronel Chrisóstomo,JOÃO CHRISÓSTOMO DE MOURA,M,Superior,RO,37906,PL,Exercício,Titular,1
+204379,Acácio Favacho,ACÁCIO DA SILVA FAVACHO NETO,M,Superior,AP,36899,MDB,Exercício,Titular,1
+204387,Sargento Fahur,GILSON CARDOSO FAHUR,M,Ensino Fundamental,PR,37906,PL,Exercício,Titular,2
+204388,Bibo Nunes,ALCIBIO MESQUITA BIBO NUNES,M,Superior Incompleto,RS,37906,PL,Exercício,Titular,1
+204390,Professor Alcides,ALCIDES RIBEIRO FILHO,M,Mestrado,GO,36835,PSDB,Exercício,Titular,2
+204391,José Nelto,JOSÉ NELTO LAGARES DAS MERCEZ,M,Superior,GO,38009,UNIÃO,Exercício,Titular,2
+204394,Gervásio Maia,GERVÁSIO AGRIPINO MAIA,M,Superior,PB,36779,PCdoB,Exercício,Titular,2
+204395,Pedro Lupion,PEDRO DEBONI LUPION MELLO,M,Mestrado,PR,37908,REPUBLICANOS,Exercício,Titular,2
+204396,Vermelho,NELSI COGUETTO MARIA,M,Superior,PR,37906,PL,Exercício,Titular,2
+204398,Felipe Francischini,LUIS FELIPE BONATTO FRANCISCHINI,M,Superior,PR,36896,PODE,Exercício,Titular,2
+204404,Lucas Redecker,LUCAS BELLO REDECKER,M,Superior,RS,36834,PSD,Exercício,Titular,2
+204406,Pedro Westphalen,PEDRO BANDARRA WESTPHALEN,M,Superior,RS,37903,PP,Exercício,Titular,1
+204407,Fernanda Melchionna,FERNANDA MELCHIONNA E SILVA,F,Superior,RS,36839,PSOL,Exercício,Titular,1
+204408,Gustinho Ribeiro,LUIZ AUGUSTO CARVALHO RIBEIRO FILHO,M,Superior,SE,37903,PP,Exercício,Titular,2
+204409,Daniel Trzeciak,DANIEL TRZECIAK DUARTE,M,Superior,RS,36835,PSDB,Exercício,Titular,1
+204410,Luisa Canziani,LUISA CANZIANI DOS SANTOS SILVEIRA,F,Mestrado,PR,38009,UNIÃO,Exercício,Titular,2
+204411,Filipe Barros,FILIPE BARROS BAPTISTA DE TOLEDO RIBEIRO,M,Superior,PR,37906,PL,Exercício,Titular,1
+204412,Dr. Zacharias Calil,ZACARIAS CALIL HAMU,M,Superior,GO,36899,MDB,Exercício,Titular,2
+204416,Sanderson,UBIRATAN ANTUNES SANDERSON,M,Pós-Graduação,RS,37906,PL,Exercício,Titular,1
+204419,Glaustin da Fokus,GLAUSKSTON BATISTA RIOS,M,Superior,GO,36896,PODE,Exercício,Titular,2
+204422,Ossesio Silva,OSSESIO JOSE DA SILVA,M,Superior Incompleto,PE,37908,REPUBLICANOS,Suplência,Suplente,1
+204423,André Ferreira,ANDRÉ FERREIRA RODRIGUES,M,Superior,PE,37906,PL,Exercício,Titular,1
+204425,Silvio Costa Filho,SILVIO SERAFIM COSTA FILHO,M,Superior,PE,37908,REPUBLICANOS,Exercício,Titular,1
+204426,Carlos Veras,JOSÉ CARLOS VERAS DOS SANTOS,M,Superior,PE,36844,PT,Exercício,Titular,1
+204427,Fernando Rodolfo,FERNANDO RODOLFO TENORIO DE VASCONCELOS,M,Superior,PE,38010,PRD,Exercício,Titular,2
+204431,Marcos Aurélio Sampaio,MARCOS AURÉLIO  PÁDUA RIBEIRO GONÇALVES DE SAMPAIO,M,Superior,PI,36899,MDB,Exercício,Titular,2
+204433,Marcelo Calero,MARCELO CALERO FARIA GARCIA,M,Mestrado,RJ,36834,PSD,Suplência,Suplente,1
+204436,Isnaldo Bulhões Jr.,ISNALDO BULHOES BARROS JUNIOR,M,Superior,AL,36899,MDB,Exercício,Titular,1
+204441,Otoni de Paula,OTONI MOURA DE PAULO JUNIOR,M,Superior Incompleto,RJ,36834,PSD,Exercício,Titular,2
+204444,Helio Lopes,HELIO FERNANDO BARBOSA LOPES,M,Superior,RJ,37906,PL,Exercício,Titular,1
+204445,Fernando Mineiro,FERNANDO WANDERLEY VARGAS DA SILVA,M,Superior,RN,36844,PT,Exercício,Titular,1
+204448,Luiz Antonio Corrêa,LUIZ ANTONIO C. C. CORRÊA DA SILVA,M,Superior,RJ,37903,PP,Suplência,Suplente,1
+204449,Nelson Barbudo,NELSON NED PREVIDENTE,M,Ensino Médio,MT,36896,PODE,Exercício,Efetivado,2
+204450,Doutor Luizinho,LUIZ ANTONIO DE SOUZA TEIXEIRA JÚNIOR,M,Superior,RJ,37903,PP,Exercício,Titular,1
+204453,Natália Bonavides,NATÁLIA BASTOS BONAVIDES,F,Mestrado,RN,36844,PT,Exercício,Titular,1
+204455,Luiz Lima,LUIZ EDUARDO CARNEIRO DA SILVA DE SOUZA LIMA,M,Superior,RJ,37901,NOVO,Exercício,Titular,2
+204456,Gutemberg Reis,GUTEMBERG REIS DE OLIVEIRA,M,Ensino Médio,RJ,36899,MDB,Exercício,Titular,1
+204457,Juninho do Pneu,ROGERIO TEIXEIRA JUNIOR,M,Ensino Médio,RJ,36835,PSDB,Exercício,Titular,2
+204459,Daniela do Waguinho,DANIELA MOTE DE SOUZA CARNEIRO,F,Pós-Graduação,RJ,37908,REPUBLICANOS,Exercício,Titular,2
+204460,Carlos Jordy,Carlos Roberto Jordy Coelho de Mattos,M,Superior,RJ,37906,PL,Exercício,Titular,1
+204462,Chris Tonietto,CHRISTINE NOGUEIRA DOS REIS TONIETTO,F,Superior,RJ,37906,PL,Exercício,Titular,1
+204464,Talíria Petrone,TALIRIA PETRONE SOARES,F,Mestrado,RJ,36839,PSOL,Exercício,Titular,1
+204472,José Medeiros,JOSE ANTONIO DOS SANTOS MEDEIROS,M,Pós-Graduação,MT,37906,PL,Exercício,Titular,1
+204473,General Girão,ELIÉSER GIRÃO MONTEIRO FILHO,M,Doutorado,RN,37906,PL,Exercício,Titular,1
+204474,Juarez Costa,JUAREZ ALVES DA COSTA,M,Ensino Médio Incompleto,MT,37908,REPUBLICANOS,Exercício,Titular,2
+204476,Chiquinho Brazão,JOÃO FRANCISCO INÁCIO BRAZÃO,M,Ensino Médio,RJ,36852,S.PART.,Vacância,Titular,2
+204479,Nicoletti,ANTONIO CARLOS NICOLETTI,M,Superior,RR,37906,PL,Exercício,Titular,2
+204480,Rogério Correia,ROGÉRIO CORREIA DE MOURA BAPTISTA,M,Superior,MG,36844,PT,Exercício,Titular,1
+204481,Dr. Jaziel,JAZIEL PEREIRA DE SOUSA,M,Superior,CE,37906,PL,Exercício,Titular,1
+204482,Euclydes Pettersen,EUCLYDES MARCOS PETTERSEN NETO,M,Superior,MG,37908,REPUBLICANOS,Exercício,Titular,2
+204485,Luiz Carlos Motta,LUIZ CARLOS MOTTA,M,Superior,SP,37906,PL,Exercício,Titular,1
+204486,Mauro Benevides Filho,CARLOS MAURO BENEVIDES FILHO,M,Doutorado,CE,38009,UNIÃO,Exercício,Titular,2
+204488,Célio Studart,CELIO STUDART BARBOSA,M,Superior,CE,36834,PSD,Exercício,Titular,1
+204489,Robério Monteiro,MARCOS ROBERIO RIBEIRO MONTEIRO,M,Ensino Fundamental,CE,36832,PSB,Exercício,Titular,2
+204491,Gilberto Abramo,GILBERTO APARECIDO ABRAMO,M,Pós-Graduação,MG,37908,REPUBLICANOS,Exercício,Titular,1
+204492,Paulo Guedes,PAULO JOSE CARLOS GUEDES,M,Superior Incompleto,MG,36844,PT,Exercício,Titular,1
+204494,Fred Costa,FREDERICO BORGES DA COSTA,M,Superior Incompleto,MG,38010,PRD,Exercício,Titular,2
+204495,Airton Faleiro,AIRTON LUIZ FALEIRO,M,Ensino Fundamental,PA,36844,PT,Exercício,Titular,1
+204496,Celso Sabino,CELSO SABINO DE OLIVEIRA,M,Doutorado,PA,36786,PDT,Exercício,Titular,2
+204497,Júnior Ferrari,JOÃO FERRARI JÚNIOR,M,Superior,PA,36834,PSD,Exercício,Titular,1
+204498,Olival Marques,OLIVAL HENRIQUE MARQUES DE SOUZA,M,Superior,PA,36896,PODE,Exercício,Titular,2
+204501,Alencar Santana,ALENCAR SANTANA BRAGA,M,Superior,SP,36844,PT,Exercício,Titular,1
+204503,Alexandre Padilha,ALEXANDRE ROCHA SANTOS PADILHA,M,Doutorado,SP,36844,PT,Licença,Titular,1
+204504,Cezinha de Madureira,ANTONIO CEZAR CORREIA FREIRE,M,Superior,SP,37906,PL,Exercício,Titular,2
+204506,Marcos Pereira,MARCOS ANTONIO PEREIRA,M,Pós-Graduação,SP,37908,REPUBLICANOS,Exercício,Titular,1
+204507,Carla Zambelli,CARLA ZAMBELLI SALGADO DE OLIVEIRA,F,Pós-Graduação,SP,37906,PL,Vacância,Titular,1
+204508,Igor Timo,IGOR TARCIANO TIMO,M,Superior Incompleto,MG,38009,UNIÃO,Exercício,Titular,3
+204511,David Soares,DAVID BEZERRA RIBEIRO SOARES,M,Pós-Graduação,SP,36896,PODE,Exercício,Titular,2
+204512,Delegado Marcelo Freitas,MARCELO EDUARDO FREITAS,M,Doutorado,MG,38009,UNIÃO,Exercício,Titular,1
+204514,Coronel Tadeu,MARCIO TADEU ANHAIA DE LEMOS,M,Mestrado,SP,37906,PL,Suplência,Suplente,1
+204515,André Janones,ANDRE LUIS GASPAR JANONES,M,Superior,MG,36886,REDE,Exercício,Titular,2
+204517,Zé Vitor,JOSE VITOR DE RESENDE AGUIAR,M,Pós-Graduação,MG,37906,PL,Exercício,Titular,1
+204518,Dr. Frederico,FREDERICO DE CASTRO ESCALEIRA,M,Superior,MG,37906,PL,Exercício,Titular,3
+204520,Junio Amaral,GERALDO JUNIO DO AMARAL,M,Superior,MG,37906,PL,Exercício,Titular,1
+204522,Marco Bertaiolli,MARCO AURELIO BERTAIOLLI,M,Mestrado,SP,36834,PSD,Vacância,Titular,1
+204524,Pinheirinho,ANTÔNIO PINHEIRO NETO,M,Superior,MG,37903,PP,Exercício,Titular,1
+204525,Rosana Valle,ROSANA DE OLIVEIRA VALLE,F,Superior,SP,37906,PL,Exercício,Titular,1
+204526,Luiz Philippe de Orleans e Bragança,LUIZ PHILIPPE DE ORLEANS BRAGANÇA,M,Mestrado,SP,37906,PL,Exercício,Titular,1
+204528,Adriana Ventura,ADRIANA MIGUEL VENTURA,F,Doutorado,SP,37901,NOVO,Exercício,Titular,1
+204531,Guilherme Derrite,GUILHERME MURARO DERRITE,M,Pós-Graduação,SP,37903,PP,Exercício,Titular,2
+204533,Idilvan Alencar,ANTONIO IDILVAN DE LIMA ALENCAR,M,Mestrado,CE,36832,PSB,Exercício,Titular,2
+204534,Tabata Amaral,TABATA CLAUDIA AMARAL DE PONTES,F,Superior,SP,36832,PSB,Exercício,Titular,1
+204535,Sâmia Bomfim,SAMIA DE SOUZA BOMFIM,F,Superior,SP,36839,PSOL,Exercício,Titular,1
+204536,Kim Kataguiri,KIM PATROCA KATAGUIRI,M,Superior,SP,38011,MISSÃO,Exercício,Titular,2
+204539,Hercílio Coelho Diniz,HERCÍLIO ARAÚJO DINIZ FILHO,M,Superior Incompleto,MG,36899,MDB,Exercício,Titular,1
+204540,Maria Rosas,MARIA DO PARTO MENDES ROSAS,F,Pós-Graduação,SP,37908,REPUBLICANOS,Exercício,Titular,1
+204541,Eduardo Bismarck,EDUARDO HENRIQUE MAIA BISMARCK,M,Superior,CE,36851,PV,Exercício,Titular,2
+204549,AJ Albuquerque,ANTONIO JOSE AGUIAR ALBUQUERQUE,M,Superior,CE,37903,PP,Exercício,Titular,1
+204550,Júnior Mano,ANTÔNIO LUIZ RODRIGUES MANO JÚNIOR,M,Superior,CE,36832,PSB,Exercício,Titular,2
+204553,Pastor Sargento Isidório,MANOEL ISIDORIO DE SANTANA JUNIOR,M,Superior Incompleto,BA,36898,AVANTE,Exercício,Titular,1
+204557,Sidney Leite,SIDNEY RICARDO DE OLIVEIRA LEITE,M,Superior,AM,36834,PSD,Exercício,Titular,1
+204558,Marcelo Nilo,JOSÉ MARCELO DO NASCIMENTO NILO,M,Superior,BA,37908,REPUBLICANOS,Exercício,Suplente,1
+204559,Zé Neto,JOSÉ CERQUEIRA DE SANTANA NETO,M,Pós-Graduação,BA,36844,PT,Exercício,Titular,1
+204560,Adolfo Viana,ADOLFO VIANA DE CASTRO NETO,M,Superior,BA,36835,PSDB,Exercício,Titular,1
+204563,Josimar Maranhãozinho,JOSIMAR CUNHA RODRIGUES,M,Superior,MA,37906,PL,Exercício,Titular,1
+204566,Marreca Filho,ANTONIO DA CRUZ FILGUEIRA NETO,M,Superior Incompleto,MA,36896,PODE,Exercício,Titular,3
+204567,Raimundo Costa,RAIMUNDO MAGALHÃES COSTA,M,Superior,BA,36834,PSD,Exercício,Titular,2
+204570,Pastor Gil,GILDENEMIR DE LIMA SOUSA,M,Superior,MA,37906,PL,Exercício,Titular,1
+204571,Alex Santana,ALEX MARCO SANTANA SOUSA,M,Ensino Médio,BA,37908,REPUBLICANOS,Licença,Titular,1
+204572,Capitão Alberto Neto,ALBERTO BARROS CAVALCANTE NETO,M,Pós-Graduação,AM,37906,PL,Exercício,Titular,1
+204573,Otto Alencar Filho,OTTO ROBERTO MENDONÇA DE ALENCAR FILHO,M,Pós-Graduação,BA,36834,PSD,Vacância,Titular,1
+204574,Junior Lourenço,JOSE LOURENÇO BOMFIM JUNIOR,M,Superior,MA,36899,MDB,Exercício,Titular,2
+205476,Charles Fernandes,CHARLES FERNANDES SILVEIRA SANTANA,M,Superior,BA,36834,PSD,Exercício,Efetivado,1
+205550,Jorge Braz,JORGE BRAZ DE OLIVEIRA,M,Superior,RJ,37908,REPUBLICANOS,Exercício,Titular,1
+205865,Reinhold Stephanes,REINHOLD STEPHANES JUNIOR,M,Superior,PR,37906,PL,Suplência,Suplente,2
+206018,Célia Xakriabá,CÉLIA NUNES CORREA,F,Doutorado,MG,36839,PSOL,Exercício,Titular,1
+208297,Katia Dias,KATIA REGINA OLIVEIRA DIAS,F,,MG,37908,REPUBLICANOS,Suplência,Suplente,3
+209189,Joseildo Ramos,JOSEILDO RIBEIRO RAMOS,M,Superior,BA,36844,PT,Exercício,Titular,1
+209787,Nikolas Ferreira,NIKOLAS FERREIRA DE OLIVEIRA,M,Superior,MG,37906,PL,Exercício,Titular,1
+210989,Bruno Farias,BRUNO SOUZA FARIAS,M,Mestrado,MG,37908,REPUBLICANOS,Exercício,Titular,2
+212625,Dr. Gonçalo,ANTONIO ELIZABETH GONÇALO DE SOUSA,M,Superior,MA,36896,PODE,Suplência,Suplente,1
+213274,Ricardo Silva,RICARDO AUGUSTO MACHADO DA SILVA,M,Superior,SP,36834,PSD,Vacância,Titular,1
+213762,Carla Dickson,HILKEA CARLA DE SOUZA MEDEIROS LIMA,F,Superior,RN,37906,PL,Exercício,Efetivado,2
+214694,Jorge Goetten,JORGE GOETTEN DE LIMA,M,Superior,SC,37908,REPUBLICANOS,Exercício,Titular,2
+215043,Josivaldo JP,JOSIVALDO DOS SANTOS MELO,M,Ensino Médio,MA,38009,UNIÃO,Exercício,Titular,2
+217480,Jones Moura,JONES BARBOSA DE MOURA,M,Superior,RJ,36834,PSD,Suplência,Suplente,1
+218086,Ely Santos,ELIANE DE SOUSA ALVES,F,Ensino Médio,SP,37908,REPUBLICANOS,Suplência,Suplente,1
+219585,Marco Brasil,MARCO AURELIO RIBEIRO,M,Ensino Médio,PR,37903,PP,Suplência,Suplente,1
+220008,Eliza Virgínia,ELIZA VIRGINIA DE SOUZA FERNANDES,F,Superior,PB,37903,PP,Suplência,Suplente,1
+220526,Gilvan da Federal,GILVAN AGUIAR COSTA,M,Superior,ES,37906,PL,Exercício,Titular,1
+220527,Jack Rocha,JACKELINE OLIVEIRA ROCHA,F,Superior Incompleto,ES,36844,PT,Exercício,Titular,1
+220528,Dr. Victor Linhalis,VICTOR GAROZI LINHALIS,M,Pós-Graduação,ES,36832,PSB,Exercício,Titular,2
+220529,Gilson Daniel,GILSON DANIEL BATISTA,M,Mestrado,ES,36896,PODE,Exercício,Titular,1
+220530,Messias Donato,Manoel Messias Donato Bezerra,M,Mestrado,ES,38009,UNIÃO,Exercício,Titular,2
+220531,Gilvan Maximo,GILVAM MAXIMO,M,Ensino Fundamental,DF,37908,REPUBLICANOS,Suplência,Suplente,1
+220532,Rafael Prudente,RAFAEL CAVALCANTI PRUDENTE,M,Mestrado,DF,36899,MDB,Exercício,Titular,1
+220533,Prof. Reginaldo Veras,Reginaldo Veras Coelho,M,Pós-Graduação,DF,36851,PV,Exercício,Titular,1
+220534,Fred Linhares,DAVYS FREDERICO TEIXEIRA LINHARES,M,Superior,DF,37908,REPUBLICANOS,Exercício,Titular,1
+220536,Zé Haroldo Cathedral,JOSÉ HAROLDO FIGUEIREDO CAMPOS,M,Superior,RR,38009,UNIÃO,Exercício,Titular,2
+220537,Helena Lima,MARIA HELENA TEIXEIRA LIMA,F,Pós-Graduação,RR,36834,PSD,Exercício,Titular,2
+220538,Albuquerque,JOSÉ FRANCISCO LOPES DE ALBUQUERQUE,M,Superior,RR,37908,REPUBLICANOS,Exercício,Titular,1
+220539,Defensor Stélio Dener,STÉLIO DENER DE SOUZA CRUZ,M,Superior,RR,38009,UNIÃO,Exercício,Titular,2
+220540,Duda Ramos,DUDA BRITO RAMOS,M,Superior,RR,36896,PODE,Exercício,Titular,2
+220542,Alexandre Guimarães,JOSÉ ALEXANDRE DOMINGUES GUIMARÃES,M,Superior,TO,36899,MDB,Exercício,Titular,2
+220543,Ricardo Ayres,RICARDO AYRES DE CARVALHO,M,Mestrado,TO,37908,REPUBLICANOS,Exercício,Titular,1
+220544,Antonio Andrade,ANTONIO POINCARE ANDRADE FILHO,M,Superior,TO,36835,PSDB,Exercício,Titular,2
+220545,Filipe Martins,FILIPE MARTINS DOS SANTOS,M,Superior,TO,37906,PL,Exercício,Titular,1
+220546,Rodolfo Nogueira,RODOLFO OLIVEIRA NOGUEIRA,M,Superior,MS,37906,PL,Exercício,Titular,1
+220547,Marcos Pollon,MARCOS SBOROWSKI POLLON,M,Superior,MS,37906,PL,Exercício,Titular,1
+220548,Camila Jara,CAMILA BAZACHI JARA MARZOCHI,F,Superior,MS,36844,PT,Exercício,Titular,1
+220549,Any Ortiz,ANY MACHADO ORTIZ,F,Pós-Graduação,RS,37903,PP,Exercício,Titular,2
+220550,Mauricio Marcon,MAURICIO BEDIN MARCON,M,Superior,RS,37906,PL,Exercício,Titular,2
+220551,Franciane Bayer,FRANCIANE ABADE BAYER MULLER,F,Superior,RS,37908,REPUBLICANOS,Exercício,Titular,1
+220552,Zucco,LUCIANO LORENZINI ZUCCO,M,Mestrado,RS,37906,PL,Exercício,Titular,2
+220553,Denise Pessôa,DENISE DA SILVA PESSÔA,F,Superior,RS,36844,PT,Exercício,Titular,1
+220554,Alexandre Lindenmeyer,ALEXANDRE DUARTE LINDENMEYER,M,Superior,RS,36844,PT,Exercício,Titular,1
+220555,Daiana Santos,DAIANA SILVA DOS SANTOS,F,Superior,RS,36779,PCdoB,Exercício,Titular,1
+220556,Ana Paula Lima,ANA PAULA DE SOUZA LIMA,F,Superior,SC,36844,PT,Exercício,Titular,1
+220557,Daniela Reinehr,DANIELA CRISTINA REINEHR,F,Superior,SC,37906,PL,Exercício,Titular,1
+220558,Zé Trovão,MARCOS ANTONIO PEREIRA GOMES,M,Ensino Médio,SC,37906,PL,Exercício,Titular,1
+220559,Julia Zanatta,JULIA PEDROSO ZANATTA,F,Superior,SC,37906,PL,Exercício,Titular,1
+220560,Thiago de Joaldo,JOSE THIAGO ALVES DE CARVALHO,M,Pós-Graduação,SE,37908,REPUBLICANOS,Exercício,Titular,2
+220561,Delegada Katarina,KATARINA FEITOZA LIMA SANTANA,F,Pós-Graduação,SE,36834,PSD,Exercício,Titular,1
+220563,Icaro de Valmir,ICARO BARBOSA COSTA,M,Ensino Médio,SE,37908,REPUBLICANOS,Exercício,Titular,2
+220564,Yandra Moura,YANDRA BARRETO FERREIRA,F,Superior,SE,38009,UNIÃO,Exercício,Titular,1
+220565,Delegada Adriana Accorsi,ADRIANA SAUTHIER ACCORSI,F,Superior,GO,36844,PT,Exercício,Titular,1
+220566,Lêda Borges,Lêda Borges de Moura,F,Superior,GO,37908,REPUBLICANOS,Exercício,Titular,2
+220567,Jeferson Rodrigues,JEFERSON RODRIGUES LEMOS,M,Ensino Médio,GO,36835,PSDB,Exercício,Titular,2
+220568,Gustavo Gayer,GUSTAVO GAYER MACHADO DE ARAUJO,M,Superior Incompleto,GO,37906,PL,Exercício,Titular,1
+220569,Silvye Alves,SILVYE ALVES DA SILVA,F,Superior,GO,38009,UNIÃO,Exercício,Titular,1
+220570,Dr. Ismael Alexandrino,ISMAEL ALEXANDRINO JUNIOR,M,Pós-Graduação,GO,36834,PSD,Exercício,Titular,1
+220571,Daniel Agrobom,DANIEL VIEIRA RAMOS,M,Ensino Médio,GO,36834,PSD,Exercício,Titular,2
+220572,Marussa Boldrin,MARUSSA CASSIA FAVARO BOLDRIN,F,Superior,GO,37908,REPUBLICANOS,Exercício,Titular,2
+220573,Dorinaldo Malafaia,DORINALDO BARBOSA MALAFAIA,M,Superior,AP,36786,PDT,Exercício,Titular,1
+220574,Cabo Gilberto Silva,GILBERTO GOMES DA SILVA,M,Superior,PB,37906,PL,Exercício,Titular,1
+220575,Sonize Barbosa,SONIZE PIMENTEL DOS SANTOS BARBOSA,F,Superior,AP,37906,PL,Suplência,Suplente,1
+220576,Alfredo Gaspar,ALFREDO GASPAR DE MENDONÇA NETO,M,Pós-Graduação,AL,37906,PL,Exercício,Titular,2
+220577,Augusto Puppio,JOSÉ AUGUSTO PUPPIO REIS JÚNIOR,M,,AP,36899,MDB,Suplência,Suplente,1
+220578,Josenildo,JOSENILDO SANTOS ABRANTES,M,Pós-Graduação,AP,36786,PDT,Exercício,Titular,1
+220579,Silvia Waiãpi,SILVIA NOBRE LOPES,F,Mestrado,AP,37906,PL,Suplência,Suplente,1
+220580,Professora Goreth,MARIA GORETH DA SILVA E SOUSA,F,Doutorado Incompleto,AP,36786,PDT,Suplência,Suplente,1
+220581,Luciano Amaral,LUCIANO SURUAGY DO AMARAL FILHO,M,Superior,AL,36834,PSD,Exercício,Titular,2
+220582,Daniel Barbosa,DANIEL BARBOSA DE ALMEIDA SILVA,M,Pós-Graduação,AL,37903,PP,Exercício,Titular,1
+220583,Delegado Fabio Costa,FABIO MICHEY COSTA DA SILVA,M,Pós-Graduação,AL,37903,PP,Exercício,Titular,1
+220584,Murilo Galdino,CÁSSIO MURILO GALDINO DE ARAÚJO,M,Pós-Graduação,PB,37908,REPUBLICANOS,Exercício,Titular,1
+220585,Mersinho Lucena,FRANCISCO EMERSON ASSIS DE LUCENA,M,Ensino Médio,PB,36834,PSD,Exercício,Titular,2
+220586,Rafael Brito,RAFAEL DE GOES BRITO,M,Pós-Graduação,AL,36899,MDB,Exercício,Titular,1
+220587,Gerlen Diniz,GEHLEN DINIZ ANDRADE,M,Superior,AC,37903,PP,Vacância,Titular,1
+220588,Roberto Duarte,ROBERTO DUARTE JUNIOR,M,Pós-Graduação,AC,37908,REPUBLICANOS,Exercício,Titular,1
+220589,Eduardo Velloso,EDUARDO OVÍDIO BORGES DE VELLOSO VIANNA,M,Superior,AC,37904,SOLIDARIEDADE,Exercício,Titular,2
+220590,Coronel Ulysses,ULYSSES FREITAS PEREIRA DE ARAÚJO,M,,AC,38009,UNIÃO,Exercício,Titular,1
+220591,Meire Serafim,ROZIMEIRE RIBEIRO ANDRADE,F,Superior,AC,38009,UNIÃO,Exercício,Titular,1
+220592,Zezinho Barbary,JOSÉ ESTEPHAN AMORIM BARBARY FILHO,M,Ensino Fundamental,AC,37903,PP,Exercício,Titular,1
+220593,Abilio Brunini,ABILIO JACQUES BRUNINI MOUMER,M,Superior,MT,37906,PL,Vacância,Titular,1
+220594,Coronel Assis,JONILDO JOSÉ DE ASSIS,M,Superior,MT,37906,PL,Exercício,Titular,2
+220595,Coronel Fernanda,RUBIA FERNANDA DINIZ ROBSON SANTOS DE SIQUEIRA,F,Superior,MT,37906,PL,Exercício,Titular,1
+220596,Amália Barros,AMÁLIA SCUDELER DE BARROS SANTOS,F,Superior,MT,37906,PL,Vacância,Titular,1
+220597,Thiago Flores,THIAGO LEITE FLORES PEREIRA,M,Pós-Graduação,RO,38009,UNIÃO,Exercício,Titular,3
+220598,Tarcísio Motta,TARCISIO MOTTA DE CARVALHO,M,Doutorado,RJ,36839,PSOL,Exercício,Titular,1
+220599,Marcelo Crivella,MARCELO BEZERRA  CRIVELLA,M,Superior,RJ,37908,REPUBLICANOS,Exercício,Titular,1
+220600,Lebrão,JOSE EURIPEDES CLEMENTE,M,Ensino Fundamental,RO,38009,UNIÃO,Suplência,Suplente,1
+220601,Washington Quaquá,WASHINGTON LUIZ CARDOSO SIQUEIRA,M,Superior,RJ,36844,PT,Vacância,Titular,1
+220602,Dimas Gadelha,DIMAS DE PAIVA GADELHA JUNIOR,M,Pós-Graduação,RJ,36844,PT,Exercício,Titular,1
+220603,Dani Cunha,DANIELLE DYTZ DA CUNHA,F,Pós-Graduação,RJ,37906,PL,Exercício,Titular,2
+220604,Marcos Tavares,MARCOS PAULO BARBOSA TAVARES,M,Pós-Graduação,RJ,36786,PDT,Exercício,Titular,1
+220605,Bandeira de Mello,EDUARDO CARVALHO BANDEIRA DE MELLO,M,Superior,RJ,36851,PV,Exercício,Titular,2
+220606,Reimont,REIMONT LUIZ OTONI SANTA BARBARA,M,Doutorado Incompleto,RJ,36844,PT,Exercício,Titular,1
+220607,Max Lemos,MAX RODRIGUES LEMOS,M,Superior,RJ,38009,UNIÃO,Exercício,Titular,4
+220608,Cristiane Lopes,CRISTIANE LOPES DA LUZ,F,Superior,RO,36896,PODE,Exercício,Titular,2
+220609,Maurício Carvalho,MAURICIO FONSECA RIBEIRO CARVALHO DE MORAES,M,Doutorado Incompleto,RO,38009,UNIÃO,Exercício,Titular,1
+220610,Dr. Fernando Máximo,FERNANDO RODRIGUES MÁXIMO,M,Mestrado,RO,37906,PL,Exercício,Titular,2
+220611,General Pazuello,EDUARDO PAZUELLO,M,Superior,RJ,37906,PL,Exercício,Titular,1
+220612,Bebeto,Carlos Roberto Rodrigues,M,Ensino Médio,RJ,37903,PP,Exercício,Titular,2
+220613,Roberto Monteiro Pai,ROBERTO LUIZ RODRIGUES DE OLIVEIRA,M,Superior Incompleto,RJ,37906,PL,Exercício,Titular,1
+220614,Dr. Daniel Soranz,DANIEL RICARDO SORANZ PINTO,M,Doutorado,RJ,36834,PSD,Exercício,Titular,1
+220615,Pastor Henrique Vieira,HENRIQUE DOS SANTOS VIEIRA LIMA,M,Superior,RJ,36839,PSOL,Exercício,Titular,1
+220616,Luciano Vieira,LUCIANO VIEIRA MENDES,M,Superior,RJ,36835,PSDB,Exercício,Titular,3
+220617,Murillo Gouvea,MURILLO GOUVEA RODRIGUES,M,Superior,RJ,36835,PSDB,Exercício,Titular,2
+220618,Sargento Portugal,JOSÉ PORTUGAL NETO,M,Pós-Graduação,RJ,36896,PODE,Exercício,Titular,1
+220619,Delegado Ramagem,ALEXANDRE RAMAGEM RODRIGUES,M,,RJ,37906,PL,Vacância,Titular,1
+220620,Rosângela Reis,ROSANGELA DE OLIVEIRA CAMPOS REIS,F,Superior,MG,37906,PL,Exercício,Titular,1
+220621,Sargento Gonçalves,Evandro Gonçalves da Silva Júnior,M,Superior,RN,37906,PL,Exercício,Titular,1
+220622,Nely Aquino,NELI PEREIRA DE AQUINO,F,Superior Incompleto,MG,36896,PODE,Exercício,Titular,1
+220623,Duda Salabert,DUDA SALABERT ROSA,F,Superior,MG,36839,PSOL,Exercício,Titular,2
+220624,Robinson Faria,ROBINSON MESQUITA DE FARIA,M,Superior,RN,37903,PP,Exercício,Titular,2
+220625,Delegada Ione,IONE MARIA MOREIRA DIAS BARBOSA,F,Mestrado,MG,37906,PL,Exercício,Titular,2
+220626,Rafael Simoes,RAFAEL TADEU SIMÕES,M,Superior,MG,38009,UNIÃO,Exercício,Titular,1
+220627,Paulinho Freire,PAULO EDUARDO DA COSTA FREIRE,M,Superior Incompleto,RN,38009,UNIÃO,Vacância,Titular,1
+220628,Mauricio do Vôlei,MAURICIO LUIZ DE SOUZA,M,Superior Incompleto,MG,37906,PL,Exercício,Titular,1
+220629,Dandara,DANDARA TONANTZIN SILVA CASTRO,F,Mestrado,MG,36844,PT,Exercício,Titular,1
+220630,Pedro Aihara,PEDRO DOSHIKAZU PIANCHAO AIHARA,M,Mestrado,MG,37903,PP,Exercício,Titular,3
+220631,Samuel Viana,SAMUEL JOSÉ RODRIGUES DE VIANA,M,Pós-Graduação,MG,38009,UNIÃO,Exercício,Titular,3
+220632,Ana Pimentel,ANA CRISTINA DE LIMA PIMENTEL,F,Doutorado,MG,36844,PT,Exercício,Titular,1
+220633,Ricardo Salles,RICARDO DE AQUINO SALLES,M,Superior,SP,37901,NOVO,Exercício,Titular,2
+220634,Marcelo Lima,MARCELO DE LIMA FERNANDES,M,Superior,SP,36832,PSB,Vacância,Titular,3
+220635,Bruno Ganem,BRUNO AREVALO GANEM,M,Superior,SP,36896,PODE,Exercício,Titular,1
+220636,Luiz Marinho,LUIZ MARINHO,M,Superior,SP,36844,PT,Licença,Titular,1
+220637,Marina Silva,MARIA OSMARINA MARINA DA SILVA VAZ DE LIMA,F,Superior,SP,36886,REDE,Exercício,Titular,1
+220638,Antonio Carlos Rodrigues,ANTONIO CARLOS RODRIGUES,M,Pós-Graduação,SP,36896,PODE,Exercício,Titular,2
+220639,Guilherme Boulos,GUILHERME CASTRO BOULOS,M,Mestrado,SP,36839,PSOL,Licença,Titular,1
+220640,Juliana Cardoso,JULIANA CARDOSO,F,Superior,SP,36844,PT,Exercício,Titular,1
+220641,Rodrigo Gambale,RODRIGO GAMBALE VIEIRA,M,Superior Incompleto,SP,36896,PODE,Exercício,Titular,1
+220642,Delegado Bruno Lima,BRUNO MARCELLO DE OLIVEIRA LIMA,M,Pós-Graduação,SP,36896,PODE,Exercício,Titular,2
+220643,Sônia Guajajara,SONIA BONE DE SOUSA SILVA,F,Superior,SP,36839,PSOL,Exercício,Titular,1
+220644,Rosangela Moro,ROSANGELA MARIA WOLFF DE QUADROS MORO,F,Pós-Graduação,SP,37906,PL,Exercício,Titular,2
+220645,Erika Hilton,ERIKA SANTOS SILVA,F,Superior,SP,36839,PSOL,Exercício,Titular,1
+220646,Felipe Becari,FELIPE BECARI COMENALE,M,Superior,SP,36896,PODE,Exercício,Titular,2
+220647,Mauricio Neves,MANOEL MAURICIO SILVA NEVES,M,Superior,SP,37903,PP,Exercício,Titular,1
+220648,Marangoni,FERNANDO JOSE DE SOUZA MARANGONI,M,Doutorado,SP,36896,PODE,Exercício,Titular,2
+220649,Delegado da Cunha,CARLOS ALBERTO DA CUNHA,M,Pós-Graduação,SP,38009,UNIÃO,Exercício,Titular,2
+220650,Paulo Alexandre Barbosa,PAULO ALEXANDRE PEREIRA BARBOSA,M,Superior,SP,36834,PSD,Exercício,Titular,2
+220651,Simone Marquetto,SIMONE APARECIDA MARQUETO CURRALADAS,F,Superior,SP,37903,PP,Exercício,Titular,2
+220652,Delegado Palumbo,MARIO PALUMBO JUNIOR,M,Superior,SP,36896,PODE,Exercício,Titular,2
+220653,Fábio Teruel,Fábio Eduardo de Oliveira Teruel,M,Superior,SP,36899,MDB,Exercício,Titular,1
+220654,Delegado Paulo Bilynskyj,PAULO FRANCISCO MUNIZ BILYNSKYJ,M,Pós-Graduação,SP,37906,PL,Exercício,Titular,1
+220655,Mario Frias,MARIO LUIS FRIAS,M,Ensino Médio,SP,37906,PL,Exercício,Titular,1
+220656,Fernanda Pessoa,FERNANDA ENEIDA PESSOA CARACAS DE SOUZA,F,Superior,CE,36834,PSD,Exercício,Titular,2
+220657,André Fernandes,ANDRÉ FERNANDES DE MOURA,M,Pós-Graduação,CE,37906,PL,Exercício,Titular,1
+220658,Luiz Gastão,LUIZ GASTÃO BITTENCOURT DA SILVA,M,Superior,CE,36834,PSD,Exercício,Titular,1
+220659,Dayany Bittencourt,DAYANY BITTENCOURT SANTIL,F,Ensino Médio,CE,38009,UNIÃO,Suplência,Suplente,1
+220660,Yury Bruno,YURY BRUNO ALENCAR ARAUJO,M,Superior,CE,36899,MDB,Exercício,Titular,3
+220661,Matheus Noronha,MATHEUS SOARES NORONHA,M,Superior Incompleto,CE,37906,PL,Exercício,Titular,1
+220662,Lucas Ramos,LUCAS CAVALCANTI RAMOS,M,Superior,PE,36832,PSB,Exercício,Titular,1
+220663,Eriberto Medeiros,JOSÉ ERIBERTO MEDEIROS DE OLIVEIRA,M,Superior,PE,36832,PSB,Exercício,Titular,1
+220664,Guilherme Uchoa,GUILHERME A. UCHOA CAVALCANTI PESSOA DE MELO JUNIOR,M,Superior,PE,36834,PSD,Exercício,Titular,2
+220665,Clarissa Tércio,ERICA CLARISSA BORBA CORDEIRO DE MOURA,F,Ensino Médio,PE,37903,PP,Exercício,Titular,1
+220666,Coronel Meira,LUIZ DE FRANÇA E SILVA MEIRA,M,Superior,PE,37906,PL,Exercício,Titular,1
+220667,Pedro Campos,PEDRO HENRIQUE DE A. L. C. CAMPOS,M,Superior,PE,36832,PSB,Exercício,Titular,1
+220668,Maria Arraes,MARIA LEAL ARRAES DE ALENCAR,F,Pós-Graduação,PE,36832,PSB,Exercício,Titular,2
+220669,Lula da Fonte,LUIZ EDUARDO DE QUEIROZ CAMPOS DA FONTE ALBUQUERQUE,M,Superior,PE,37903,PP,Exercício,Titular,1
+220670,Iza Arruda,IZA PAULA DE DEUS E MELLO ALBUQUERQUE ARRUDA,F,Mestrado Incompleto,PE,36899,MDB,Exercício,Titular,1
+220671,Dilvanda Faro,DILVANDA FURTADO FARO,F,Superior Incompleto,PA,36844,PT,Exercício,Titular,1
+220672,Henderson Pinto,HENDERSON LIRA PINTO,M,Superior Incompleto,PA,38009,UNIÃO,Exercício,Titular,2
+220673,Delegado Caveira,LENILDO MENDES DOS SANTOS SERTÃO,M,Superior,PA,37906,PL,Exercício,Titular,1
+220674,Dra. Alessandra Haber,ALESSANDRA HABER CARVALHO SANTOS,F,Superior,PA,36896,PODE,Exercício,Titular,2
+220675,Antônio Doido,ANTONIO LEOCÁDIO DOS SANTOS,M,Superior,PA,36899,MDB,Exercício,Titular,1
+220676,Andreia Siqueira,ANDREIA BRITO GONÇALVES SIQUEIRA,F,Superior,PA,36832,PSB,Exercício,Titular,2
+220677,Keniston Braga,KENISTON DE JESUS REGO BRAGA,M,Superior Incompleto,PA,36899,MDB,Exercício,Titular,1
+220681,Fábio Macedo,FÁBIO HENRIQUE DIAS DE  MACEDO,M,Ensino Médio,MA,36896,PODE,Exercício,Titular,1
+220682,Tadeu Veneri,ANTONIO TADEU VENERI,M,Superior Incompleto,PR,36844,PT,Exercício,Titular,1
+220683,Beto Richa,CARLOS ALBERTO RICHA,M,Superior,PR,36835,PSDB,Exercício,Titular,1
+220684,Tião Medeiros,SEBASTIÃO HENRIQUE DE MEDEIROS,M,Superior,PR,37903,PP,Exercício,Titular,1
+220685,Paulo Litro,PAULO HENRIQUE COLETTI FERNANDES,M,Pós-Graduação,PR,38009,UNIÃO,Exercício,Titular,2
+220686,Duarte Jr.,HILDELIS SILVA DUARTE JUNIOR,M,Doutorado Incompleto,MA,36898,AVANTE,Exercício,Titular,2
+220687,Márcio Honaiser,MARCIO JOSE HONAISER,M,Pós-Graduação,MA,37904,SOLIDARIEDADE,Exercício,Titular,2
+220688,Dr. Francisco,FRANCISCO DE ASSIS DE OLIVEIRA COSTA,M,Pós-Graduação,PI,36844,PT,Exercício,Titular,1
+220689,Detinha,MARIA DEUSDETE LIMA CUNHA RODRIGUES,F,Superior,MA,37906,PL,Exercício,Titular,1
+220690,Capitão Alden,ALDEN JOSE LAZARO DA SILVA,M,Superior,BA,37906,PL,Exercício,Titular,1
+220691,Diego Coronel,DIEGO HENRIQUE SILVA CERQUEIRA MARTINS,M,Superior,BA,37908,REPUBLICANOS,Exercício,Titular,2
+220692,Dal Barreto,ADALBERTO ROSA BARRETO,M,Ensino Fundamental,BA,38009,UNIÃO,Exercício,Titular,1
+220693,Roberta Roma,Roberta de Araujo Costa Roma,F,Superior,BA,37906,PL,Exercício,Titular,1
+220694,Ricardo Maia,RICARDO MAIA CHAVES DE SOUZA,M,Ensino Médio,BA,36899,MDB,Exercício,Titular,1
+220695,Rogéria Santos,ROGÉRIA DE ALMEIDA PEREIRA DOS SANTOS,F,Superior,BA,37908,REPUBLICANOS,Exercício,Titular,1
+220696,Ivoneide Caetano,IVONEIDE SOUZA CAETANO,F,Superior,BA,36844,PT,Exercício,Titular,1
+220697,Jadyel Alencar,JADYEL SILVA ALENCAR,M,Superior Incompleto,PI,37908,REPUBLICANOS,Exercício,Titular,2
+220698,Beto Preto,CARLOS ALBERTO GEBRIM PRETO,M,Pós-Graduação,PR,36834,PSD,Exercício,Titular,1
+220699,Castro Neto,JOSÉ DIAS DE CASTRO NETO,M,Superior,PI,36899,MDB,Exercício,Titular,2
+220700,Florentino Neto,FLORENTINO ALVES VERAS NETO,M,,PI,36844,PT,Exercício,Titular,1
+220701,Delegado Matheus Laiola,MATHEUS ARAUJO LAIOLA,M,Pós-Graduação,PR,38009,UNIÃO,Exercício,Titular,1
+220702,Geraldo Mendes,GERALDO GABRIEL MENDES,M,Ensino Médio Incompleto,PR,38009,UNIÃO,Exercício,Titular,1
+220703,Neto Carletto,ORLANDO SULZ DE ALMEIDA NETO,M,Superior,BA,36898,AVANTE,Exercício,Titular,2
+220704,Carol Dartora,ANA CAROLINA MOURA MELO DARTORA,F,Superior,PR,36844,PT,Exercício,Titular,1
+220705,Deltan Dallagnol,DELTAN MARTINAZZO DALLAGNOL,M,Mestrado,PR,36896,PODE,Vacância,Não Eleito,1
+220706,Padovani,NELSON FERNANDO PADOVANI,M,Superior,PR,37903,PP,Exercício,Titular,4
+220707,Amanda Gentil,AMANDA KELLY GENTIL GUIMARÃES ROSA,F,Superior,MA,37903,PP,Exercício,Titular,1
+220708,Gabriel Nunes,GABRIEL JOSE MOURA NUNES SOARES,M,Pós-Graduação,BA,36834,PSD,Exercício,Titular,1
+220712,Fausto Jr.,FAUSTO VIEIRA DOS SANTOS JUNIOR,M,Superior,AM,38009,UNIÃO,Exercício,Titular,1
+220713,Saullo Vianna,SAULLO VELAME VIANNA,M,Superior,AM,36899,MDB,Exercício,Titular,2
+220714,Adail Filho,ADAIL JOSÉ FIGUEIREDO PINHEIRO,M,Superior Incompleto,AM,36899,MDB,Exercício,Titular,2
+220715,Amom Mandel,AMOM MANDEL LINS FILHO,M,Mestrado Incompleto,AM,37908,REPUBLICANOS,Exercício,Titular,2
+221148,Alfredinho,ALFREDO ALVES CAVALCANTE,M,Ensino Médio,SP,36844,PT,Exercício,Suplente,1
+221328,Adilson Barroso,ADILSON BARROSO OLIVEIRA,M,Superior,SP,37906,PL,Exercício,Efetivado,1
+221329,Ricardo Abrão,RICARDO MARTINS DAVID,M,Superior,RJ,36835,PSDB,Exercício,Efetivado,2
+221338,Professora Luciene Cavalcante,LUCIENE CAVALCANTE DA SILVA,F,Superior,SP,36839,PSOL,Exercício,Suplente,1
+221339,Dr. Benjamim,BENJAMIM DE OLIVEIRA,M,Superior,MA,38009,UNIÃO,Vacância,Suplente,1
+221378,Reginete Bispo,REGINETE SOUZA BISPO,F,Superior,RS,36844,PT,Suplência,Suplente,1
+222142,Coronel Telhada,PAULO ADRIANO LOPES LUCINDA TELHADA,M,Superior,SP,37903,PP,Suplência,Suplente,1
+222429,Luis Carlos Gomes,LUIS CARLOS GOMES DA SILVA,M,Superior,RJ,37908,REPUBLICANOS,Suplência,Suplente,1
+222565,Soldado Noelio,NOELIO DA ROCHA OLIVEIRA,M,,CE,38009,UNIÃO,Suplência,Suplente,1
+223128,Rodrigo Estacho,RODRIGO TLUSTIK VENEK,M,Superior Incompleto,PR,36834,PSD,Suplência,Suplente,1
+223398,Ulisses Guimarães,ULISSES SUAID PORTO GUIMARÃES BORGES,M,,MG,36899,MDB,Suplência,Suplente,1
+224117,Gabriel Mota,GABRIEL MOTA E SILVA,M,Superior,RR,38009,UNIÃO,Exercício,Efetivado,2
+224333,Welter,ELTON CARLOS WELTER,M,Superior,PR,36844,PT,Exercício,Efetivado,1
+225386,Renan Ferreirinha,RENAN FERREIRINHA CARNEIRO,M,Mestrado,RJ,36834,PSD,Suplência,Suplente,1
+225727,Flavinha,ANA FLÁVIA RODRIGUES RAMIRO,F,Superior,MT,36899,MDB,Suplência,Suplente,1
+225730,Enfermeira Ana Paula,ANA PAULA BRANDÃO DA SILVA FARIAS,F,Superior,CE,36896,PODE,Suplência,Suplente,2
+225846,Itamar Paim,ITAMAR PAIM PRUCH,M,,PR,37906,PL,Exercício,Suplente,1
+226075,Priscila Costa,PRISCILA BEZERRA DA COSTA,F,Superior,CE,37906,PL,Exercício,Titular,1
+226179,Gisela Simona,GISELA SIMONA VIANA DE SOUZA,F,Superior,MT,38009,UNIÃO,Suplência,Suplente,1
+226410,Márcio Correa,MÁRCIO AURÉLIO CORRÊA,M,Superior,GO,36899,MDB,Suplência,Suplente,1
+226553,Eliane Braz,FRANCISCA ELIANE BRAZ DE CARVALHO,F,Superior,CE,36834,PSD,Suplência,Suplente,1
+226708,Allan Garcês,ALLAN QUADROS GARCÊS,M,Superior,MA,37903,PP,Suplência,Suplente,1
+226837,Saulo Pedroso,SAULO PEDROSO DE SOUZA,M,Superior,SP,36834,PSD,Exercício,Efetivado,1
+227275,Mariana Carvalho,TACILLA MARIANA CARVALHO SILVA,F,Superior,MA,37908,REPUBLICANOS,Suplência,Suplente,3
+227310,Silvio Antonio,SILVIO ANTONIO GUIMARAES MACHADO,M,,MA,37906,PL,Suplência,Suplente,1
+227323,Luciano Galego,LUCIANO RODRIGUES SEIDEL,M,,MA,37906,PL,Suplência,Suplente,1
+227324,Henrique Júnior,HENRIQUE CESAR FERREIRA DE MELO LIMA JUNIOR,M,Superior Incompleto,MA,37906,PL,Suplência,Suplente,1
+227370,Felipe Saliba,FELIPE MAURÍCIO SALIBA DE SOUZA,M,,MG,38010,PRD,Suplência,Suplente,2
+227401,Dr Fabio Rueda,FABIO GONÇALVES DE RUEDA,M,Mestrado,AC,38009,UNIÃO,Suplência,Suplente,1
+227433,Douglas Viegas,DOUGLAS DE PAULO VIEGAS,M,,SP,38009,UNIÃO,Suplência,Suplente,1
+227660,Nitinho,JOSENITO VITALE DE JESUS,M,Ensino Médio,SE,36834,PSD,Suplência,Suplente,1
+227800,Duarte Gonçalves Jr,DUARTE EUSTÁQUIO GONÇALVES JUNIOR,M,Mestrado,MG,37908,REPUBLICANOS,Suplência,Suplente,3
+227991,Dr Flávio,FLAVIO CAMPOS FERREIRA,M,,RJ,37906,PL,Exercício,Efetivado,1
+228042,Naumi Amorim,NAUMI GOMES DE AMORIM,M,Ensino Médio,CE,36834,PSD,Suplência,Suplente,1
+228272,Délio Pinheiro,DELIO PINHEIRO NETO,M,Superior,MG,36786,PDT,Suplência,Suplente,1
+228616,Dr. Remy Soares,REMY ALVES SOARES FILHO,M,,MA,37903,PP,Suplência,Suplente,1
+228797,Júlio Oliveira,JÚLIO DA SILVA OLIVEIRA,M,,TO,37903,PP,Suplência,Suplente,1
+228837,Juliana Kolankiewicz,JULIANA ROSA DE SOUZA KOLANKIEWICZ,F,,MT,36899,MDB,Suplência,Suplente,1
+228941,Daniel José,DANIEL JOSÉ DA SILVA OLIVEIRA,M,Superior,SP,36896,PODE,Suplência,Suplente,1
+229069,Capitão Samuel,SAMUEL ALVES BARRETO,M,Pós-Graduação,SE,37903,PP,Suplência,Suplente,1
+229082,Lucyana Genésio,KARLA LUCYANA SOARES CANTO COSTA,F,,MA,36786,PDT,Suplência,Suplente,1
+229106,Carla Ayres,CARLA SIMARA LUCIANA DA SILVA AYRES,F,Doutorado,SC,36844,PT,Suplência,Suplente,1
+229112,Pedro Jr,PEDRO SOUZA CATINGUEIRO JUNIOR,M,,TO,37906,PL,Suplência,Suplente,1
+229225,Missionária Michele Collins,DAÍZE MICHELE DE AGUIAR GONÇALVES COLLINS,F,,PE,37903,PP,Suplência,Suplente,1
+229259,Pedro Tourinho,PEDRO TOURINHO DE SIQUEIRA,M,,SP,36844,PT,Suplência,Suplente,1
+229333,Gláucia Santiago,GLÁUCIA MARIA SANTIAGO RODRIGUES,F,,MG,37906,PL,Suplência,Suplente,1
+229432,Luiz Fernando Vampiro,LUIZ FERNANDO CARDOSO,M,Superior,SC,36899,MDB,Suplência,Suplente,1
+229585,Elisangela Araujo,ELISANGELA DOS SANTOS ARAUJO,F,Ensino Fundamental,BA,36844,PT,Suplência,Suplente,1
+229939,Newton Bonin,NEWTON BONIN,M,Ensino Médio,PR,38009,UNIÃO,Suplência,Suplente,1
+230088,Dra. Mayra Pinheiro,MAYRA ISABEL CORREIA PINHEIRO,F,Superior,CE,37906,PL,Suplência,Suplente,1
+230177,Tadeu Oliveira,TADEU MAGELA DE OLIVEIRA,M,,CE,37906,PL,Suplência,Suplente,1
+230762,Pastor Claudio Mariano,CLAUDIO MARIANO SILVA,M,Secundário Incompleto,PA,38009,UNIÃO,Suplência,Suplente,1
+230764,Ivan Junior,MAURO IVAN F. SANTIAGO JR,M,Superior,MA,38009,UNIÃO,Suplência,Suplente,1
+230765,Enfermeira Rejane,REJANE DE ALMEIDA,F,Superior,RJ,36779,PCdoB,Exercício,Efetivado,1
+230767,Rodrigo da Zaeli,RODRIGO LUGLI,M,Superior,MT,37906,PL,Exercício,Efetivado,1
+230768,Zé Adriano,JOSE ADRIANO RIBEIRO DA SILVA,M,Pós-Graduação,AC,37903,PP,Exercício,Efetivado,1
+230957,João Cury,João Cury Neto,M,Superior,SP,36899,MDB,Exercício,Efetivado,1
+231911,Lenir de Assis,LENIR CANDIDA DE ASSIS,F,Superior,PR,36844,PT,Suplência,Suplente,1
+233218,Nelinho Freitas,RONDINELLE PEREIRA DE FREITAS,M,,CE,36899,MDB,Exercício,Efetivado,1
+233592,Paulo Lemos,PAULO CESAR LEMOS DE OLIVEIRA,M,Superior,AP,36844,PT,Exercício,Titular,2
+233594,Rafael Fera,RAFAEL BENTO PEREIRA,M,,RO,36896,PODE,Exercício,Titular,1
+233598,Samuel Santos,SAMUEL JOSE DOS SANTOS,M,,GO,36896,PODE,Suplência,Suplente,2
+234253,Lucas Abrahao,LUCAS ABRAHAO ROSA CEZARIO DE ALMEIDA,M,Superior,AP,36886,REDE,Suplência,Suplente,1
+234310,Ricardo Galvão,RICARDO MAGNUS OSÓRIO GALVÃO,M,Doutorado,SP,36886,REDE,Suplência,Suplente,1
+234388,Fabiano Cazeca,FABIANO LOPES FERREIRA CAZECA,M,,MG,38010,PRD,Suplência,Suplente,2
+234406,Elmano Férrer,ELMANO FÉRRER DE ALMEIDA,M,Superior,PI,37903,PP,Suplência,Suplente,1
+234673,Vanderlan Alves,VALDERLAN ALVES DE SOUZA,M,,CE,37904,SOLIDARIEDADE,Suplência,Suplente,3
+234788,Heloísa Helena,HELOÍSA HELENA LIMA DE MORAES CARVALHO,F,Superior,RJ,36886,REDE,Suplência,Suplente,1
+234840,Cristiano Furlan,CRISTIANO BEVILACQUA FURLAN,M,,AP,36886,REDE,Suplência,Suplente,1
+235088,Ribeiro Neto,AIRES DO ESPIRITO SANTO RIBEIRO NETO,M,Superior,MA,37904,SOLIDARIEDADE,Suplência,Suplente,3
+235620,Ilacir Bicalho,ILACIR BICALHO DE BARROS,M,Superior,MG,37908,REPUBLICANOS,Suplência,Suplente,3
+235712,Vavá,HEBER GOMES NEIVA,M,,MG,36898,AVANTE,Suplência,Suplente,1
+235776,Sérgio Turra,SERGIO BERGONSI TURRA,M,Superior,RS,37903,PP,Suplência,Suplente,1
+235800,Jorge Araújo,JORGE SILVA DE ARAÚJO,M,,BA,37903,PP,Suplência,Suplente,1
+235869,João Carlos,JOÃO CARLOS DOS SANTOS MELLO,M,,AM,37908,REPUBLICANOS,Suplência,Suplente,1
+236284,Glaycon Franco,GLYCON MOREIRA FRANCO,M,Superior,MG,36835,PSDB,Vacância,Efetivado,2
+236375,Marcos Braz,MARCOS TEIXEIRA BRAZ,M,Superior Incompleto,RJ,36835,PSDB,Suplência,Suplente,2
+236423,Valdir Trindade,VALDIR TRINDADE DOS SANTOS,M,,PB,37908,REPUBLICANOS,Suplência,Suplente,1
+236518,Santin Roveda,HILTON SANTIN ROVEDA,M,Superior,PR,38009,UNIÃO,Suplência,Suplente,1
