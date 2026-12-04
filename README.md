@@ -2,7 +2,7 @@
 
 **Data Science · Engenharia de Software · UniEVANGÉLICA · Turma B · 3ª VA**
 
-**Integrantes:** Brunno Rafael Magalhães Silva, Fellipe Domingos Silva, Gutto de Souza Sales, Gustavo Garcia Neres, Higor Giovane Monteiro Torres
+**Integrantes:** Brunno Rafael Magalhães Silva, Fellipe Domingos Silva, Gutto de Souza Sales, Gustavo Garcia Neres, Higor Giovane Monteiro Torres, Rafael Dias Ferreira Santos
 
 **Tema:** Transparência: gastos da Cota para o Exercício da Atividade Parlamentar (CEAP) da Câmara dos Deputados.
 

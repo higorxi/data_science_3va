@@ -41,12 +41,12 @@ Escolham **uma** pessoa que precisa decidir algo com esses dados. Ideias para di
 | Bloco | Tempo | Quem | Slide | O que precisa ter |
 |---|---|---|---|---|
 | 1 · Gancho | 0:00–0:30 | Integrante 1 | 1 | Um número forte ligado à pergunta-guia. Cada um diz o nome na primeira fala. |
-| 2 · Contexto | 0:30–1:15 | Integrante 1 | 2 | Quem é o público, que decisão ele toma, por que agora. |
-| 3 · Conflito | 1:15–2:00 | Integrante 2 | 3 | A tensão que os dados mostram. **Termina com a Big Idea.** |
-| (opcional) Como chegamos aqui | ≤ 30 s | Integrante 2 | 4 | Fontes e o desenho do pipeline (`docs/diagrama_fluxo.png`). Sem código. |
-| 4 · Evidência | 2:00–4:30 | Integrantes 3 e 4 | 5 a 8 | 3 ou 4 gráficos do painel, **um por slide**, cada um com uma mensagem e o número. |
-| 5 · Recomendação | 4:30–5:45 | Integrante 5 | 9 | 1 a 3 ações: o que fazer, quem faz, que resultado esperar. |
-| 6 · Limitações e fechamento | 5:45–6:30 | Integrante 5 | 10 | 1 ou 2 frases de limitação + Big Idea repetida. |
+| 2 · Contexto | 0:30–1:15 | Integrante 2 | 2 | Quem é o público, que decisão ele toma, por que agora. |
+| 3 · Conflito | 1:15–2:00 | Integrante 3 | 3 | A tensão que os dados mostram. **Termina com a Big Idea.** |
+| (opcional) Como chegamos aqui | ≤ 30 s | Integrante 3 | 4 | Fontes e o desenho do pipeline (`docs/diagrama_fluxo.png`). Sem código. |
+| 4 · Evidência | 2:00–4:30 | Integrantes 4 e 5 | 5 a 8 | 3 ou 4 gráficos do painel, **um por slide**, cada um com uma mensagem e o número. |
+| 5 · Recomendação | 4:30–5:45 | Integrante 6 | 9 | 1 a 3 ações: o que fazer, quem faz, que resultado esperar. |
+| 6 · Limitações e fechamento | 5:45–6:30 | Integrante 6 | 10 | 1 ou 2 frases de limitação + Big Idea repetida. |
 
 Gráficos sugeridos para os slides de evidência (já exportados em `figuras/`):
 `g5_grupos_despesa.png`, `g2_distancia_gasto.png`, `g8_ranking_ufs.png`, `g6_calor_regiao_grupo.png` (ou `g3_boxplot_regioes.png`).
