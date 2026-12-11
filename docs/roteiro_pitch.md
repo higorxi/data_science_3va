@@ -24,7 +24,7 @@
 
 **T03 🎥** "Eu sou o Fellipe. Esta apresentação é para a **Mesa Diretora da Câmara**, que define as regras e os limites da cota parlamentar. A legislatura atual termina em janeiro de 2027, então agora é a hora de decidir se essas regras continuam como estão para os próximos deputados."
 
-**T04 🖼️ slide 2** "A cota é dinheiro público. Cada deputado tem um limite por mês e é reembolsado quando apresenta notas fiscais e recibos. A cota paga passagens, combustível, divulgação do mandato, escritório, alimentação. E tudo isso é publicado no portal de dados abertos da Câmara, que foi a nossa fonte."
+**T04 🖼️ slide 2** "A cota é dinheiro público. Cada deputado tem um limite por mês e é reembolsado quando apresenta notas fiscais e recibos. A cota paga passagens, combustível, divulgação do mandato, escritório, alimentação. E tudo isso é publicado no portal de dados abertos da Câmara, que foi a nossa fonte. Para ter uma ideia do tamanho: só em 2025 foram mais de 235 mil notas e recibos, de 562 deputados, entre titulares e suplentes."
 
 ## Bloco 3 · Conflito · Gutto
 
@@ -38,13 +38,13 @@
 
 **T08 🎥** "Eu sou o Gustavo. Vou mostrar com o quê o dinheiro é gasto e o peso da distância."
 
-**T09 🖼️ slide 5** "Este gráfico mostra os gastos de 2025 por tipo. A divulgação lidera, com **102 milhões de reais**, 39% do total. Depois vêm combustível e locomoção, com 26%, e passagens aéreas, com 19%. Ou seja, viagem e deslocamento juntos ficam em 45%, menos da metade."
+**T09 🖼️ slide 5** "Este gráfico mostra os gastos de 2025 por tipo. A divulgação lidera, com **102 milhões de reais**, 39% do total. Depois vêm combustível e locomoção, com 26%, e passagens aéreas, com 19%. Ou seja, viagem e deslocamento juntos ficam em 45%, menos da metade. E a divulgação está espalhada: são mais de 18 mil notas, de mais de 3 mil fornecedores diferentes. O mais usado é o Facebook, contratado por 143 deputados."
 
 **T10 🖼️ slide 6** "Aqui, cada ponto é um estado. Quanto mais longe de Brasília, maior o gasto mensal do deputado: **cada mil quilômetros a mais somam uns 4.900 reais por mês**. A relação é forte, mas não é perfeita: Mato Grosso do Sul, que fica perto, gasta mais do que a distância explicaria, e o Amazonas, que fica longe, gasta menos."
 
 **T11 🎥** "Eu sou o Higor. Agora, quem gasta mais e de onde vem a diferença."
 
-**T12 🖼️ slide 7** "Este é o ranking dos estados pelo gasto mensal de cada deputado. Três dos cinco que mais gastam são do Norte: **Roraima, Acre e Rondônia**, todos acima de 50 mil reais por mês. No fim da lista estão Goiás e o Distrito Federal, os mais perto de Brasília."
+**T12 🖼️ slide 7** "Este é o ranking dos estados pelo gasto mensal de cada deputado. Três dos cinco que mais gastam são do Norte: **Roraima, Acre e Rondônia**, todos acima de 50 mil reais por mês. A média do país é de 42,7 mil. No fim da lista estão Goiás e o Distrito Federal, os mais perto de Brasília. E São Paulo e Rio de Janeiro, que têm as maiores bancadas, também ficam abaixo da média."
 
 **T13 🖼️ slide 8** "Aqui está o gasto mensal de um deputado, por região e por tipo. Em passagens aéreas, quem está longe de Brasília gasta de **8 a 9 mil reais por mês**; no Centro-Oeste, **2,8 mil**. E a divulgação pesa em todo o país: vai de **13,8 mil no Sul a 20,7 mil no Norte**, sempre o maior item da conta."
 
@@ -56,7 +56,7 @@
 
 ## Bloco 6 · Limitações e fechamento · Rafael
 
-**T16 🖼️ slide 10** "Os nossos dados têm limites. Olhamos só 2025, e a Câmara ainda lança despesas atrasadas. A distância é em linha reta, e o limite da cota de cada estado não entrou na conta. E gasto alto, sozinho, não quer dizer irregularidade."
+**T16 🖼️ slide 10** "Os nossos dados têm limites. Olhamos só 2025, e a Câmara ainda lança despesas atrasadas. A distância é em linha reta, e o limite da cota de cada estado não entrou na conta. E gasto alto, sozinho, não quer dizer irregularidade: a nossa análise mostra onde olhar, não quem errou."
 
 **T17 🎥** "Mas o recado fica: a distância explica uma parte, e a divulgação é o maior gasto. Revisar a cota começa por ela. Obrigado!"
 
@@ -66,13 +66,13 @@
 
 | Bloco | Quem | Trechos | Tempo |
 |---|---|---|---|
-| 1 · Gancho | Brunno | T01, T02 | 0:35 |
-| 2 · Contexto | Fellipe | T03, T04 | 0:45 |
-| 3 · Conflito | Gutto | T05, T06 (+T07) | 0:50 (+0:25) |
-| 4 · Evidência | Gustavo | T08 a T10 | 1:10 |
-| 4 · Evidência | Higor | T11 a T13 | 1:00 |
-| 5 e 6 · Recomendação e fechamento | Rafael | T14 a T17 | 1:30 |
-| **Total** | | | **≈ 5:50 a 6:15** |
+| 1 · Gancho | Brunno | T01, T02 | 0:32 |
+| 2 · Contexto | Fellipe | T03, T04 | 0:53 |
+| 3 · Conflito | Gutto | T05, T06 (+T07) | 0:45 (+0:21) |
+| 4 · Evidência | Gustavo | T08 a T10 | 1:06 |
+| 4 · Evidência | Higor | T11 a T13 | 1:05 |
+| 5 e 6 · Recomendação e fechamento | Rafael | T14 a T17 | 1:21 |
+| **Total** | | | **≈ 6:03** com o T07 (falando a uns 140 palavras por minuto) |
 
 Se o total passar de 7 minutos, cortem o T07. Se ficar abaixo de 5, falem mais devagar ou acrescentem um exemplo nos trechos de slide.
 
