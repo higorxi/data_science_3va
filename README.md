@@ -11,7 +11,8 @@
 **Recorte:** todos os deputados da legislatura 57 (27 UFs), despesas com competência em 2025. 235.726 lançamentos, 562 deputados com despesa.
 O trabalho de limpeza usava só o Centro-Oeste. Ampliamos para o país inteiro para poder comparar regiões, mantendo o mesmo dataset e o mesmo código de limpeza.
 
-**🎥 Vídeo do pitch:** _[colar aqui o link do YouTube (não listado) ou do Google Drive (qualquer pessoa com o link)]_
+**🎥 Vídeo do pitch (6:37):** <https://drive.google.com/file/d/1TciT6QwfMrxg57ma8ns9eiYaO27i9Np8/view?usp=sharing>  
+**Slides:** [`docs/pitch_slides.pdf`](docs/pitch_slides.pdf) · **Roteiro:** [`docs/roteiro_pitch.md`](docs/roteiro_pitch.md)
 
 ## Fontes de dados
 
