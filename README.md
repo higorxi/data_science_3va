@@ -51,7 +51,9 @@ projeto-grupo08/
     ├── dicionario_dados.md
     ├── diagrama_fluxo.png
     ├── guia_resumo_e_pitch.md
-    ├── pitch_slides.pdf        (a fazer pelo grupo)
+    ├── roteiro_pitch.md        # roteiro do vídeo, trecho por trecho
+    ├── pitch_slides.pdf        # 10 slides do pitch
+    ├── pitch_video.md          # link do vídeo
     └── resumo_executivo.pdf    (a fazer pelo grupo)
 ```
 

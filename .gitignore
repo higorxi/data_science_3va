@@ -6,3 +6,8 @@ __pycache__/
 
 # sobras de uma tentativa de criar o banco (podem ser apagadas)
 _to_delete/
+
+# gravações e vídeos do pitch (grandes demais para o GitHub)
+video/
+*.mp4
+*.mov
